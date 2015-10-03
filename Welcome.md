@@ -1,1 +1,3 @@
-0
+Welcome to the modding wiki! Here you'll find all the information you need to start modding Parkitect! If this documentation does not answer you questions, please check out [/r/ParkitectModding](https://reddit.com/r/ParkitectModding).
+
+If you've found a typo or additional information for this website, feel free to add or update this wiki! You're able to edit it via [GitHub](https://github.com/ParkitectNexus/ParkitectNexusClient/wiki).
