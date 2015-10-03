@@ -4,37 +4,37 @@ Options
 -------
 There are a few configurable options in the mod.json file.
 
-**AssetBundleDir** (string) (optional)  
+**AssetBundleDir** (string) *(optional)*  
 The path to the mod's asset bundles.
 
-**AssetBundlePrefix** (string) (optional)  
+**AssetBundlePrefix** (string) *(optional)*  
 A unqiue prefix for this mod's asset bundles.
 
-**BaseDir** (string) (optional)  
+**BaseDir** (string) *(optional)*  
 The path to the directory which contains your `.csproj` file.
 
-**CompilerVersion** (string) (optional)  
+**CompilerVersion** (string) *(optional)*  
 The compiler version used when compiling the mod. The default value is `"v4.0"`.
 
-**CodeFiles** (string[]) (optional) \*  
+**CodeFiles** (string[]) *(optional)* \*  
 A list of .cs files containing the mod logic. The default value is `[]`.
 
-**EntryPoint** (string)  
-The name (including namespaces) of your entry point class. This class must implement `IMod`. (required)
+**EntryPoint** (string) **(required)**  
+The name (including namespaces) of your entry point class. This class must implement `IMod`.
 
-**IsDevelopment** (boolean) (optional)  
+**IsDevelopment** (boolean) *(optional)*  
 Set to true to let the client recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
-**Name** (string) (optional)  
+**Name** (string) *(optional)*  
 The name of your mod.
 
-**Project** (string) (optional) \*  
+**Project** (string) **(required)** \*  
 The name of your `.csproj` file.
 
-**ReferencedAssemblies** (string[]) (optional) \*  
+**ReferencedAssemblies** (string[]) *(optional)* \*  
 A list of assembly references used by this mod.
 
-\*: If `Project` is null, `CodeFiles` and `ReferencedAssemblies` *must* be set.
+\*: If `Project` is left empty(null), `CodeFiles` and `ReferencedAssemblies` *must* be set.
 
 Example
 -------
