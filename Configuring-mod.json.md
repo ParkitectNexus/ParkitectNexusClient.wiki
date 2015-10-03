@@ -22,8 +22,8 @@ A list of .cs files containing the mod logic. The default value is `[]`.
 **EntryPoint** (string)  
 The name (including namespaces) of your entry point class. This class must implement `IMod`. (required)
 
-**IsDevelopment** (boolean)  
-Set to true to let the client recompile this mod at every launch. While set to true the mod can't be uninstalled either. (optional)
+**IsDevelopment** (boolean) (optional)  
+Set to true to let the client recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
 **Name** (string) (optional)  
 The name of your mod.
