@@ -6,7 +6,7 @@ Setup
 
 Basics
 ======
-- [Quick Start](quick-start)
+- [Getting Started](getting-started)
 - [The IMod Interface](the-imod-interface)
 
 Advanced
