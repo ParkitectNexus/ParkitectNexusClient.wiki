@@ -1,4 +1,4 @@
-The IMod interface can be found in`(Game Directory)/Parkitect_Data/Managed/Assembly-CSharp.dll` and looks roughly like this.
+The IMod interface can be found in`(Game Directory)/Parkitect_Data/Managed/Assembly-CSharp.dll` and looks roughly like this:
 
 
 ``` cs
