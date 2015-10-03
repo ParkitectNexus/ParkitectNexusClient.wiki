@@ -11,4 +11,5 @@ Basics
 
 Releasing
 ---------
+- [Preparing for release](Preparing-for-release)
 - [Releasing on ParkitectNexus](Releasing-on-ParkitectNexus)
