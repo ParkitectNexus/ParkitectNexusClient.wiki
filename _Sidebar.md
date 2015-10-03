@@ -11,4 +11,4 @@ Basics
 
 Releasing
 ---------
-- [Releasing-on-ParkitectNexus](Releasing-on-ParkitectNexus)
+- [Releasing onParkitectNexus](Releasing-on-ParkitectNexus)
