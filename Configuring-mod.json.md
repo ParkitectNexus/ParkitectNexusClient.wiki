@@ -20,10 +20,10 @@ The compiler version used when compiling the mod. The default value is `"v4.0"`.
 A list of .cs files containing the mod logic. The default value is `[]`.
 
 **EntryPoint** (string) **(required)**  
-The name (including namespaces) of your entry point class. This class must implement `IMod`.
+The fully qualifid name of your entry point class. This class must implement `IMod`.
 
 **IsDevelopment** (boolean) *(optional)*  
-Set to true to let the client recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
+If set to true the client will recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
 **Name** (string) **(required)**  
 The name of your mod.
