@@ -8,7 +8,7 @@ Creating a mod is peanuts, the only requirements are
 
 Make sure that your Parkitect Game has a subfolder 'mods'. This folder will contain all the downloaded mods and the one's that your are currently developing.
 
-Download or clone the https://github.com/ParkitectNexus/ModTemplate repo to a subfolder of 'mods' and rename accordingly. Open Visual Studio and go to File > New > Project from existing files. In the first screen, set the project type to C#. In the second navigate to your newly created folder and set the name of your mod, make sure that output type is set to class library. After the project is created, add references to <Parkitect Folder>/Parkitect_Data/Managed/Assembly-CSharp.dll and all the UnityEngine dll's.
+Download or clone the https://github.com/ParkitectNexus/ModTemplate repo to a subfolder of 'mods' and rename accordingly. Open Visual Studio and go to File > New > Project from existing files. In the first screen, set the project type to C#. In the second navigate to your newly created folder and set the name of your mod, make sure that output type is set to class library. After the project is created, add references to (Parkitect Folder)/Parkitect_Data/Managed/Assembly-CSharp.dll and all the UnityEngine dll's.
 
 Now we can write some code, create a class (for example 'Main') and let it extend from IMod. Implement the missing members.
 
