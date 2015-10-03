@@ -26,7 +26,7 @@ The fully qualifid name of your entry point class. This class must implement `IM
 If set to true the client will recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
 **Name** (string) **(required)**  
-The name of your mod.
+The name of your mod as displayed in the mod management of the ParkitectNexus Client.
 
 **Project** (string) **(required)** \*  
 The name of your `.csproj` file.
