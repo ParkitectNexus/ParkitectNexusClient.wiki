@@ -6,6 +6,7 @@ Setup
 
 Basics
 -------
+- [Quick Start](quickstart)
 - [The IMod Interface](the-imod-interface)
 
 Releasing
