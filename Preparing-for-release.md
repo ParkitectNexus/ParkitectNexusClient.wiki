@@ -4,4 +4,4 @@ Push all your code/assets to a GitHub repo and create a new release, see [this](
 
 Please make sure there aren't any game assets or dll's in your repository.
 
-See (releasing-on-parkitectnexus)[this] page on how to release your mod on ParkitectNexus
+See [this](releasing-on-parkitectnexus) page on how to release your mod on ParkitectNexus
