@@ -1,12 +1,8 @@
-Setup
-=====
-- [Home](welcome)
-- [Configuring mod.json](configuring-mod.json)
-- [Modding Guidelines](modding-guidelines)
-
 Basics
 ======
+- [Modding Guidelines](modding-guidelines)
 - [Getting Started](getting-started)
+- [Configuring mod.json](configuring-mod.json)
 - [The IMod Interface](the-imod-interface)
 
 Advanced
