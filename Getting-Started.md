@@ -2,6 +2,8 @@
 - [Setup](#setup)
 - [Programming](#programming)
 
+---
+
 Introduction
 ------------
 Creating your first mod is peanuts. You'll only need a few things.
