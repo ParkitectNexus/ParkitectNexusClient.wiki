@@ -1,0 +1,28 @@
+The IMod interface can be found in the `Assembly-CSharp.dll` and looks roughly like this.
+
+``` c#
+public interface IMod
+{
+    /// <summary>
+    ///     Called to indicate this instance should load its logic.
+    ///     This method is called during the loading routine of a savegame or a fresh game.
+    /// </summary>
+    onEnabled();
+
+    /// <summary>
+    ///     Called to indicate this instance should unload its logic.
+    ///     This method is called before the game quits.
+    /// </summary>
+    void onDisabled();
+
+    /// <summary>
+    ///     Gets the name of this instance.
+    /// </summary>
+    string Name { get; }
+
+    /// <summary>
+    ///     Gets the description of this instance.
+    /// </summary>
+    string Description { get; }
+}
+```
