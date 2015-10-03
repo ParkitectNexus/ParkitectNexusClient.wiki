@@ -1,6 +1,6 @@
 To release on ParkitectNexus you need:
 
-- [Prepare your mod for releasing](prepare-for-release)
+- [Prepare your mod for releasing](Preparing-for-release)
 - Public GitHub repository of your mod.
 - ParkitectNexus account
 
