@@ -1,6 +1,6 @@
 Setup
 =====
-- [Home](home)
+- [Home](Welcome)
 - [Configuring mod.json](configuring-mod.json)
 - [Modding Guidelines](modding-guidelines)
 
