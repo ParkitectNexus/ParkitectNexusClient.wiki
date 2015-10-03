@@ -1,1 +1,1 @@
-If you have any questions visit [/r/ParkitectModding](https://reddit.com/r/parkitectmodding)!
+If you have any questions, please visit [/r/ParkitectModding](https://reddit.com/r/parkitectmodding)!
