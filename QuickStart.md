@@ -12,7 +12,7 @@ Download or clone the https://github.com/ParkitectNexus/ModTemplate repo to a su
 
 Now we can write some code, create a class (for example 'Main') and let it extend from IMod. Implement the missing members.
 
-The method onEnabled will be called when a level is loading, before the loading of the save starts. onDisabled will be called when the player quits the game, just before saving. The ParkitectNexus Client automatically registers your mod if the user has enabled it.
+The method onEnabled will be called when a level is loading, before the loading of the save starts. onDisabled will be called when the player quits the game, just before saving. The ParkitectNexus Client automatically register your mod if the user has enabled it.
 
 Create a new class ExampleBehaviour and extend it from UnityEngine.MonoBehaviour and paste this method:
 
