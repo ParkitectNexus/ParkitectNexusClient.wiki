@@ -16,7 +16,7 @@ The method onEnabled will be called when a level is loading, before the loading 
 
 Create a new class ExampleBehaviour and extend it from UnityEngine.MonoBehaviour and paste this methods:
 
-    void Update()
+    void Start()
     {
         StartCoroutine(SpawnGuests());
     }
