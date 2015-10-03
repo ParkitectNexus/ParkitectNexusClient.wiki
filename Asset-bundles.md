@@ -1,0 +1,1 @@
+Some mods requires custom models, that's no problem! You can use Asset Bundles to load custom models and other assets (everything except code). See the Unity tutorial on how to create/use Asset Bundles, [click](http://docs.unity3d.com/Manual/AssetBundlesIntro.html).
