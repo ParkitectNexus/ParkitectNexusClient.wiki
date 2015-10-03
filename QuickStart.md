@@ -14,7 +14,7 @@ Now we can write some code, create a class (for example 'Main') and let it exten
 
 The method onEnabled will be called when a level is loading, before the loading of the save starts. onDisabled will be called when the player quits the game, just before saving. The ParkitectNexus Client automatically register your mod if the user has enabled it.
 
-Create a new class ExampleBehaviour and extend it from UnityEngine.MonoBehaviour and paste this methods:
+Create a new class ExampleBehaviour and extend it from UnityEngine.MonoBehaviour and paste these methods:
 
     void Start()
     {
