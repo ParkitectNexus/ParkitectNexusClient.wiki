@@ -83,7 +83,7 @@ Now the only thing that's left to do is to configuring the `mod.json` configurat
 
 *for more information on the options available in `mod.json`, [click here][mod.json]*
 
-Now start the ParkitectNexus Client and check if your mod is installed. If you now launch the game with mods and start a load a savegame, you'll find a new guest spawning every second!
+Now start the ParkitectNexus Client and check if your mod is installed. If you now launch the game with mods and start a new game, you'll find a new guest spawning every second!
 
 [ParkitectNexus Client]: https://parkitectnexus.com/download-client
 [Visual Studio]: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
