@@ -1,6 +1,6 @@
 The IMod interface can be found in the `Assembly-CSharp.dll` and looks roughly like this.
 
-``` c#
+``` cs
 public interface IMod
 {
     /// <summary>
