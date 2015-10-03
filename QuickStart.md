@@ -4,6 +4,7 @@ Creating a mod is peanuts, the only requirements are
 * Some Basic C# skills
 * Some Git(Hub) skills
 * Some Unity knowledge will go a long way
+* Visual Studio or any other c# ide
 
 Make sure that your Parkitect Game has a subfolder 'mods'. This folder will contain all the downloaded mods and the one's that your are currently developing.
 
