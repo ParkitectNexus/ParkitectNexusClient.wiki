@@ -25,7 +25,7 @@ The name (including namespaces) of your entry point class. This class must imple
 **IsDevelopment** (boolean) *(optional)*  
 Set to true to let the client recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
-**Name** (string) *(optional)*  
+**Name** (string) **(required)**  
 The name of your mod.
 
 **Project** (string) **(required)** \*  
