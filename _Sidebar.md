@@ -9,6 +9,10 @@ Basics
 - [Quick Start](quickstart)
 - [The IMod Interface](the-imod-interface)
 
+Advanced
+-------
+- [Asset Bundles (models)](Asset-bundles)
+
 Releasing
 ---------
 - [Preparing for release](Preparing-for-release)
