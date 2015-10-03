@@ -11,6 +11,6 @@ Basics
 
 Releasing
 ---------
-- [How does it work](How-does-the-client-work)
 - [Preparing for release](Preparing-for-release)
+- [How does it work](How-does-the-client-work)
 - [Releasing on ParkitectNexus](Releasing-on-ParkitectNexus)
