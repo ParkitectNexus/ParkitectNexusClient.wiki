@@ -2,6 +2,9 @@ The IMod interface can be found in`(Game Directory)/Parkitect_Data/Managed/Assem
 
 
 ``` cs
+/// <summary>
+///     An interface for user made mods.
+/// </summary>
 public interface IMod
 {
     /// <summary>
