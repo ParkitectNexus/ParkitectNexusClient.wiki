@@ -1,13 +1,13 @@
 Setup
 -----
-- [Home](home)
-- [Configuring mod.json](configuring-mod.json)
-- [Modding Guidelines](modding-guidelines)
+- [Home](/wiki/home)
+- [Configuring mod.json](/wiki/configuring-mod.json)
+- [Modding Guidelines](/wiki/modding-guidelines)
 
 Basics
 -------
-- [Quick Start](quickstart)
-- [The IMod Interface](the-imod-interface)
+- [Quick Start](/wiki/quickstart)
+- [The IMod Interface](/wiki/the-imod-interface)
 
 Releasing
 ---------
