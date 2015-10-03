@@ -6,6 +6,7 @@ Setup
 
 Basics
 -------
+- [The IMod Interface](the-imod-interface)
 
 Releasing
 ---------
