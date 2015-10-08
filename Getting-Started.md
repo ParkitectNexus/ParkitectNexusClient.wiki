@@ -65,6 +65,16 @@ public void onDisabled()
 {
     UnityEngine.Object.Destroy(_go);
 }
+
+public string Name
+{
+    get { return "Mod name"; }
+}
+
+public string Description
+{
+    get { return "Mod description"; }
+}
 ```
 
 You need to make sure onDisabled actually cleans up all the things you added or changed, otherwise the game might crash when the user loads a new game and [hot reloading] won't work and that will make mod development a lot harder.
