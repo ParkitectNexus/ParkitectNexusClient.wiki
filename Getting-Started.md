@@ -104,7 +104,7 @@ Set EntryPoint to the full qualified name of your class that implements IMod. Al
 
 *for more information on the options available in `mod.json`, [click here](configuring-mod.json)*
 
-Now save your project, 'File' > 'Save all'.
+Now save your project, in visual studio 'File' > 'Save all'.
 
 ## Compiling
 Compiling isn't needed, the mod launcher will handle that. But you can always use the compiler of your IDE to test if your code is valid.
