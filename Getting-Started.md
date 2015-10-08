@@ -91,7 +91,7 @@ You need to make sure onDisabled actually cleans up all the things you added or 
 
 Now the only thing that's left to do is to configuring the `mod.json` configuration file so the Mod Loader knows how to register your mod in the game.
 
-Set EntryPoint to the full qualified name of your class that implements IMod. Also don't forget to update the Project key.
+Set EntryPoint to the full qualified name of your class that implements IMod. Also don't forget to update the Project key to the project file.
 
 ``` json
     {
