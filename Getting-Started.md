@@ -30,7 +30,7 @@ Now we can write some code, create a class by right clicking on your project in 
 
 The method `onEnabled` will be called when the game is loading a level, before the loading of the save starts. `onDisabled` will be called when the player quits the game, just before saving. The Mod Loader will automatically register your mod to the game (provided that the user has enabled the mod).
 
-Create a new class `ExampleBehaviour`, let it extend `UnityEngine.MonoBehaviour` and paste the following methods into this class:
+Create a new class `ExampleBehaviour`, let it extend `MonoBehaviour` and paste the following methods into this class:
 
 ``` c#
 void Start()
@@ -47,6 +47,12 @@ private IEnumerator SpawnGuests()
         yield return new UnityEngine.WaitForSeconds(1);
     }
 } 
+```
+
+Don't forget the imports at the top of your file:
+```
+using UnityEngine;
+using System.Collections;
 ```
 
 The above code will spawn a new guest every second.
@@ -75,6 +81,10 @@ public string Description
 {
     get { return "Mod description"; }
 }
+```
+Don't forget the imports at the top of your file:
+```
+using UnityEngine;
 ```
 
 You need to make sure onDisabled actually cleans up all the things you added or changed, otherwise the game might crash when the user loads a new game and [hot reloading] won't work and that will make mod development a lot harder.
