@@ -104,9 +104,12 @@ Set EntryPoint to the full qualified name of your class that implements IMod. Al
 
 *for more information on the options available in `mod.json`, [click here][mod.json]*
 
-### Compiling
+Now save your project, 'File' > 'Save all'.
+
+## Compiling
 Compiling isn't needed, the mod launcher will handle that. But you can always use the compiler of your IDE to test if your code is valid.
 
+## Start your engines
 Now start the ParkitectNexus Client and check if your mod is installed. If you now launch the game with mods and start a new game, you'll find a new guest spawning every second!
 
 
