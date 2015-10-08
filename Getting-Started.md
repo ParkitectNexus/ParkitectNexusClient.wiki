@@ -105,10 +105,14 @@ Now the only thing that's left to do is to configuring the `mod.json` configurat
 
 Now start the ParkitectNexus Client and check if your mod is installed. If you now launch the game with mods and start a new game, you'll find a new guest spawning every second!
 
-[ParkitectNexus Client]: https://parkitectnexus.com/download-client
-[Visual Studio]: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
-[Git Intro]: https://github.com/blog/120-new-to-git
-[ModTemplate repository]: https://github.com/ParkitectNexus/ModTemplate/archive/master.zip
-[IMod]: the-imod-interface
-[hot reloading]: hot-reloading
-[mod.json]: configuring-mod.json
+## Compiling
+Compiling isn't needed, the mod launcher will handle that. But you can always use the compiler of your IDE to test if your code is valid.
+
+## Helpful links
+- [ParkitectNexus Client]: https://parkitectnexus.com/download-client
+- [Visual Studio]: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
+- [Git Intro]: https://github.com/blog/120-new-to-git
+- [ModTemplate repository]: https://github.com/ParkitectNexus/ModTemplate/archive/master.zip
+- [IMod]: the-imod-interface
+- [hot reloading]: hot-reloading
+- [mod.json]: configuring-mod.json
