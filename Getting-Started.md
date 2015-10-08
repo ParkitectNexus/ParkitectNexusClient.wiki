@@ -94,10 +94,10 @@ Now the only thing that's left to do is to configuring the `mod.json` configurat
 ``` json
     {
         "BaseDir": "",
-        "EntryPoint": "TestMod.Main", 
+        "EntryPoint": "TestMod.Main", // the full qualified name to your class that implements IMod
         "IsDevelopment": true, 
         "Name": "Your First Mod",
-        "Project": "YourMod.csproj"
+        "Project": "YourMod.csproj" // update this one also
     }
 ```
 
