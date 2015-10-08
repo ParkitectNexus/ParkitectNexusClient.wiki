@@ -54,7 +54,6 @@ The above code will spawn a new guest every second.
 Now go back to your `Main` class and place the following code within it:
 
 ``` c#
-
 private GameObject _go;
 public void onEnabled()
 {
