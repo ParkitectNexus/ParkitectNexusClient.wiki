@@ -26,7 +26,7 @@ After the project has been created, add references to `Assembly-CSharp.dll`, `Un
 
 Programming
 -----------
-Now we can write some code, create a class by right clicking on your project in the Solution Explorer > 'Add' > 'Class...' and name it, for example `Main`. Let the newly created class extend from [`IMod`](the-imod-interface) and implement all missing members.
+Now we can write some code, create a class by right clicking on your project in the Solution Explorer > 'Add' > 'Class...' and name it, for example `Main`. Let the newly created class extend from [`IMod`][imod] and implement all missing members.
 
 Create a new class `ExampleBehaviour`, let it extend `MonoBehaviour` and paste the following methods into this class:
 
@@ -86,7 +86,7 @@ using UnityEngine;
 ```
 The method `onEnabled` will be called when the game is loading a level, before the loading of the save starts. `onDisabled` will be called when the player quits the game, just before saving. The Mod Loader will automatically register your mod to the game (provided that the user has enabled the mod).
 
-You need to make sure onDisabled actually cleans up all the things you added or changed, otherwise the game might crash when the user loads a new game and [hot reloading](Hot-Reload) won't work and that will make mod development a lot harder.
+You need to make sure onDisabled actually cleans up all the things you added or changed, otherwise the game might crash when the user loads a new game and [hot reloading][hot reloading] won't work and that will make mod development a lot harder.
 
 Now the only thing that's left to do is to configuring the `mod.json` configuration file so the Mod Loader knows how to register your mod in the game.
 
