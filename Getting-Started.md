@@ -102,7 +102,7 @@ Set EntryPoint to the full qualified name of your class that implements IMod. Al
     }
 ```
 
-*for more information on the options available in `mod.json`, [click here][mod.json]*
+*for more information on the options available in `mod.json`, [click here](configuring-mod.json)*
 
 Now save your project, 'File' > 'Save all'.
 
