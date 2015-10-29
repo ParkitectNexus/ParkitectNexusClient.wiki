@@ -20,22 +20,22 @@ The type of your model, can be:
 - deco
 - trashbin
 - seating
-- seating_auto
+- seatingAuto
 - lamp
 - fence
 
 ## Difference seating and seating_auto
-For most seatings, seating_auto will be enough. This type will create 1 or 2 seats on default positions. If you have a special seat, like a round bench. You need to use the type seating. Make sure that this game object has child game objects of where the seats are. They need to be named Seat1, Seat2 etc.
+For most seatings, seatingAuto will be enough. This type will create 1 or 2 seats on default positions. If you have a special seat, like a round bench. You need to use the type seating. Make sure that this game object has child game objects of where the seats are. They need to be named Seat1, Seat2 etc.
 
 # Suboptions
 With some scenery types, you need to specify another set of options. Currently only for seatings and fences. See the example on how to specify these options.
 
 ## Seating options
 
-**seat_count** (decimal) (only required for type seating_auto)
+**seatCount** (decimal) (only required for type seating_auto)
 Can be 1 or 2, this will create 1/2 seats on default positions.
 
-**has_back_rest** (boolean) (required)
+**hasBackRest** (boolean) (required)
 If true, enables the animation of guests that lay their arm on the back rest.
 
 ## Fence options
@@ -52,10 +52,10 @@ The name of the model of your post surface.
 	{
 		"Bone Bench": {
 			"model": "SM_BoneBench",
-			"type": "seating_auto",
-			"seating_options": {
-				"seat_count": 2.,
-				"has_back_rest": false
+			"type": "seatingAuto",
+			"seatingOptions": {
+				"seatCount": 2.,
+				"hasBackRest": false
 			},
 			"price": 100.5
 		},
@@ -83,7 +83,7 @@ The name of the model of your post surface.
 		},
 		"Jurassic Fence Broken": {
 			"type": "fence",
-			"fence_options": {
+			"fenceOptions": {
 				"hasPost": true,
 				"flat": "SM_JurassicFence_Broken",
 				"post": "SM_JurassicFencePost"
