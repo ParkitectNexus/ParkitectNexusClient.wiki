@@ -6,8 +6,9 @@ Basics
 - [The IMod Interface](the-imod-interface)
 - [Reload mod while developing](Hot-Reload)
 
-Advanced
-========
+Custom Scenery
+======
+- [Custom scenery template](custom-scenery-template)
 - [Asset Bundles (models)](Asset-bundles)
 
 Releasing
