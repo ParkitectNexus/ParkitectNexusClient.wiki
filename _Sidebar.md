@@ -11,6 +11,7 @@ Custom Scenery
 ======
 - [Custom scenery template](custom-scenery-template)
 - [Beginner Asset Bundles](beginner-asset-bundles)
+- [Configuring scenery.json](configuring-scenery.json)
 
 Releasing
 =========
