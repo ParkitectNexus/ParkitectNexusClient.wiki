@@ -1,15 +1,16 @@
-Basics
+Modding
 ======
 - [Modding Guidelines](modding-guidelines)
 - [Getting Started](getting-started)
 - [Configuring mod.json](configuring-mod.json)
 - [The IMod Interface](the-imod-interface)
 - [Reload mod while developing](Hot-Reload)
+- [Asset Bundles (models)](Asset-bundles)
 
 Custom Scenery
 ======
 - [Custom scenery template](custom-scenery-template)
-- [Asset Bundles (models)](Asset-bundles)
+- [Beginner friendly Asset Bundles](Asset-bundles)
 
 Releasing
 =========
