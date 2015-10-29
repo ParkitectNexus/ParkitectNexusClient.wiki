@@ -24,7 +24,7 @@ The type of your model, can be:
 - lamp
 - fence
 
-## Difference seating and seating_auto
+## Difference seating and seatingAuto
 For most seatings, seatingAuto will be enough. This type will create 1 or 2 seats on default positions. If you have a special seat, like a round bench. You need to use the type seating. Make sure that this game object has child game objects of where the seats are. They need to be named Seat1, Seat2 etc.
 
 # Suboptions
