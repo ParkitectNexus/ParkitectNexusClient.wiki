@@ -10,7 +10,7 @@ Modding
 Custom Scenery
 ======
 - [Custom scenery template](custom-scenery-template)
-- [Beginner friendly Asset Bundles](beginner-asset-bundles)
+- [Beginner Asset Bundles](beginner-asset-bundles)
 
 Releasing
 =========
