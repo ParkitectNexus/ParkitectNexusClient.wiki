@@ -26,6 +26,9 @@ If you set up the mod and have your asset bundle created. We can configure the m
 
 Here you can configure all your models, change the `model` value from cube_model to a model of yours and start the game. You will now see that your model will show up in the deco window under the name of 'cube'.
 
+# Releasing
+When you're done, make sure to set the name of your mod in mod.json. See [this](Preparing-for-release) page on how to release your mod.
+
 # Tips
 - Configure the models 1 by 1.
 - make sure there are no typo's
