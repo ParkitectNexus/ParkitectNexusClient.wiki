@@ -24,7 +24,7 @@ Replace the contents with the following script:
 
 Save the file and close MonoDevelop or Visual Studio.
 
-Now select **all** the models that you want to include in an asset bundle. In the inspector on the bottom right side of your screen there is an Asset Labels section. Open the dropdown and click on new, enter your assetbundle name. If you're following this tutorial for the custom scenery, it should be 'scenery'.
+Now select **all** the models that you want to include in an asset bundle. In the inspector on the bottom right side of your screen there is an Asset Labels section. Open the dropdown and click on new, enter your assetbundle name. **If you're following this tutorial for the custom scenery, the name must be 'scenery'.**
 
 Now go in the top menu to Assets > Build AssetBundles. This can take from a few seconds to minutes, depending on how much models you have included.
 
