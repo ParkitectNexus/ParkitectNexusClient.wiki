@@ -19,7 +19,7 @@ Now start the ParkitectNexus Client and check if you're mod is enabled. If you'r
 Start the game, if everything is installed correctly, you should have a new deco object called 'Cube' in the deco window.
 
 # Creating asset bundles
-The mod only works with asset bundles, you can't drop your fbx/.obj files somewhere and expect it to work. Check [this](beginner-asset-bundles) page on how to create asset bundles. Make sure it's called 'scenery'.
+The mod only works with asset bundles, you can't drop your fbx/.obj files somewhere and expect it to work. Check [this](Asset-bundles-for-beginners) page on how to create asset bundles. Make sure it's called 'scenery'.
 
 # Configuring your models
 If you set up the mod and have your asset bundle created. We can configure the mod to let it know which models to load. First, copy your asset bundle 'scenery' to `Parkitect/mods/(your mod name)/assetbundle/`, overwrite the old one, that's the cube you just saw ingame. Now open scenery.json in the root of your mod's folder. You will see that the cube is configured here.
