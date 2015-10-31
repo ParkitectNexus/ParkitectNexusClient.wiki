@@ -12,9 +12,6 @@ There are a few configurable options in the mod.json file.
 **AssetBundleDir** (string) *(optional)*  
 The path to the mod's asset bundles.
 
-**AssetBundlePrefix** (string) *(optional)*  
-A unqiue prefix for this mod's asset bundles.
-
 **BaseDir** (string) *(optional)*  
 The path to the directory which contains your `.csproj` file.
 
