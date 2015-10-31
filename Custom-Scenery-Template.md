@@ -4,6 +4,7 @@ The custom scenery mod template is meant for people who want to add scenery to P
 
 # Requirements
 
+- ParkitectNexus Client
 - 3D Models
 - Unity 5+
 - Knowledge of JSON
