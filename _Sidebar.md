@@ -5,7 +5,6 @@ Modding
 - [Configuring mod.json](configuring-mod.json)
 - [The IMod Interface](the-imod-interface)
 - [Reload mod while developing](Hot-Reload)
-- [Asset Bundles (models)](Asset-bundles)
 
 Custom Scenery
 ======
