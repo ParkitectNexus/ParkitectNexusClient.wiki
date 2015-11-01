@@ -41,6 +41,7 @@ Some notes and advices to debug mods.
        *  e.g. if you use `System.Diagnostics.StopWatch`
 
 **Consequences:**
+
  * you can read your debug messages in the notification bar, by setting `consoleOnly = false`
  * or you can use the previous two approaches too, by setting `consoleOnly = true`
 
