@@ -81,11 +81,11 @@ List of maximum 4 hex colors, they represent the default color that is set in th
 			"type": "deco",
 			"price": 100.5,
 			"grid": true,
-		"recolorable": true,
-		"recolorableOptions": {
-			"color1": "ff0000",
-			"color2": "ff0000"
-		}
+		    "recolorable": true,
+		    "recolorableOptions": {
+			    "color1": "ff0000",
+			    "color2": "ff0000"
+		    }
 		},
 		"Dino Poop": {
 			"model": "SM_DinoPoop",
