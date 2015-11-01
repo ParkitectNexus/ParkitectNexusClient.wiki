@@ -58,7 +58,7 @@ The name of the model of your flat surface.
 The name of the model of your post surface.
 
 ## Recolorable Options
-List of maximum 4 hex colors, they represent the default color that is set in the deco window.
+List of maximum 4 hex colors, they represent the default color that is set in the deco window. Please read the [recolorable](Recolorable-objects) documentation.
 
 	"recolorableOptions": {
 		"color1": "ff0000",
