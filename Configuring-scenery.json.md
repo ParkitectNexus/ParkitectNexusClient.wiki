@@ -4,21 +4,27 @@ The scenery.json needs to have a json array with all the scenery you want to inc
 These are the settings that you can give to your scenery.
 
 **model** (string) **(required)**
+
 The name of the model/gameobject in your asset bundle
 
 **price** (decimal) **(required)**
+
 The price of your item, **must be a decimal**, 100.0 works, 100 does not.
 
 **grid** (boolean) (optional)
+
 If this item snaps to a grid, only usable for deco's
 
 **heightDelta** (decimal) (optional)
+
 The unit step in which this item can be risen with the shift key. Disabled if not provided.
 
 **recolorable** (boolean) (optional)
+
 If this object is recolorable, please read the [recolorable](Recolorable-objects) documentation.
 
 **type** (string) **(required)**
+
 The type of your model, can be: 
 - deco
 - trashbin
@@ -74,7 +80,12 @@ List of maximum 4 hex colors, they represent the default color that is set in th
 			"model": "SM_Brontosaurus",
 			"type": "deco",
 			"price": 100.5,
-			"grid": true
+			"grid": true,
+		        "recolorable": true,
+		        "recolorableOptions": {
+			    "color1": "ff0000",
+			    "color2": "ff0000"
+		        }
 		},
 		"Dino Poop": {
 			"model": "SM_DinoPoop",
