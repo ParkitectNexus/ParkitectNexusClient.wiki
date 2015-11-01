@@ -40,7 +40,7 @@ Some notes and advices for debugging mods.
       *  e.g. if you use `System.Diagnostics.StopWatch`
 
 **Consequences:**
- * you can read your debug messages in the notification, by setting `consoleOnly = false`
+ * you can read your debug messages in the notification bar, by setting `consoleOnly = false`
  * or you can use the previous two approaches too, by setting `consoleOnly = true`
 
 [[parkitectLab.statMaster] DebugNotificer.cs (2015-11-01)](https://github.com/parkitectLab/statMaster/blob/c509e48d9c64e4deab6380809de5ee48104059eb/DebugNotifier.cs)
