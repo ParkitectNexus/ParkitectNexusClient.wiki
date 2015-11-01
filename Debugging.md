@@ -19,7 +19,7 @@ Some notes and advices for debugging mods.
  
 **Consequences:**
  * you have to open the _"ModTools Console"_ inside the game
-   * you have to scroll downwards if many messages were send
+   * you have to scroll downwards if many messages were sent
  * you get red highlighted error messages
 
 [[parkitectLab.modTools] v0.0.2 "Go Manyger" Download](https://github.com/parkitectLab/modTools/releases/tag/v0.0.2)
