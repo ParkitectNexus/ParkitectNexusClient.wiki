@@ -11,6 +11,7 @@ Custom Scenery
 - [Custom scenery template](custom-scenery-template)
 - [Beginner Asset Bundles](Asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
+- [Recolorable objects](Recolorable-objects)
 
 Releasing
 =========
