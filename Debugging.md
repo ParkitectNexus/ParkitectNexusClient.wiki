@@ -33,7 +33,7 @@ Some notes and advices for debugging mods.
   * or `_debug.notification(List<string> texts)`
   * or `_debug.notification(string[] names, string[] values)`
     * to debug key to value pairs
-  * or `_debug.notification(string[] names, long[] values, uint mode = 0)
+  * or `_debug.notification(string[] names, long[] values, uint mode = 0)`
     * same as above with `mode = 0`
     * get date time by unix timestamp with `mode = 1`
     * get time span output from miliseconds values with `mode = 2`
