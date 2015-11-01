@@ -7,6 +7,7 @@ Some notes and advices to debug mods.
   * Logfile: `Parkitect\Parkitect_Data\output_log.txt`
 
 **Consequences:** 
+
  * you have to open the TXT file manually and scroll to the end
  * you have to reopen the TXT file on each update 
    * or you have to use e.g. _"Notepad++"_ with a _"Document monitor"_ plugin
