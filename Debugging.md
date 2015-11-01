@@ -1,4 +1,4 @@
-Some notes and advices for debugging mods.
+Some notes and advices to debug mods.
 
 ## Basic approach
  * Main command: 
