@@ -1,5 +1,3 @@
-# Debugging
-
 Some notes and advices for debugging mods.
 
 ## Basic approach
