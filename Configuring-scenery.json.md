@@ -15,6 +15,9 @@ If this item snaps to a grid, only usable for deco's
 **heightDelta** (decimal) (optional)
 The unit step in which this item can be risen with the shift key. Disabled if not provided.
 
+**recolorable** (boolean) (optional)
+If this object is recolorable, please read the [recolorable](Recolorable-objects) documentation.
+
 **type** (string) **(required)**
 The type of your model, can be: 
 - deco
@@ -47,6 +50,14 @@ The name of the model of your flat surface.
 
 **post** (string) **(required if hasPost is true)**
 The name of the model of your post surface.
+
+## Recolorable Options
+List of maximum 4 hex colors, they represent the default color that is set in the deco window.
+
+	"recolorableOptions": {
+		"color1": "ff0000",
+		"color2": "00ff00"
+	}
 
 # Example with all options
 	{
