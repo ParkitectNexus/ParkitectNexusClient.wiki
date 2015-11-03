@@ -36,6 +36,8 @@ In addition to the `IMod` interface, you can add a few properties which will aut
 ``` cs
 class MxampleMod : IMod
 {
+    // ...
+
     /// <summary>
     ///     Gets the path to the installation directory of this mod.
     /// <summary>
@@ -46,6 +48,6 @@ class MxampleMod : IMod
     ///     Gets a unique identifier of this mod.
     /// <summary>
     /// <remarks>This property is automatically set by the ParkitectNexus Client.</remarks>
-    public string Identifier{ get; set; }
+    public string Identifier { get; set; }
 }
 ```
