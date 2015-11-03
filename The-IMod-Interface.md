@@ -30,3 +30,22 @@ public interface IMod
     string Description { get; }
 }
 ```
+
+In addition to the `IMod` interface, you can add a few properties which will automatically be filled by the ParkitectNexus Client. These properties are optional.
+
+``` cs
+class MxampleMod : IMod
+{
+    /// <summary>
+    ///     Gets the path to the installation directory of this mod.
+    /// <summary>
+    /// <remarks>This property is automatically set by the ParkitectNexus Client.</remarks>
+    public string Path { get; set; }
+
+    /// <summary>
+    ///     Gets a unique identifier of this mod.
+    /// <summary>
+    /// <remarks>This property is automatically set by the ParkitectNexus Client.</remarks>
+    public string Identifier{ get; set; }
+}
+```
