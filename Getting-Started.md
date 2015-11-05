@@ -26,7 +26,7 @@ After the project has been created, add references to `Assembly-CSharp.dll`, `Un
 
 Programming
 -----------
-Now we can write some code, create a class by right clicking on your project in the Solution Explorer > 'Add' > 'Class...' and name it, for example `Main`. Let the newly created class extend from [`IMod`][imod] and implement all missing members.
+Now we can write some code, create a class by right clicking on your project in the Solution Explorer > 'Add' > 'Class...' and name it, for example `Main`. Let the newly created class extend from [`IMod`][imod] and implement all missing members. Make sure the class is marked as `public`.
 
 Create a new class `ExampleBehaviour`, let it extend `MonoBehaviour` and paste the following methods into this class:
 
