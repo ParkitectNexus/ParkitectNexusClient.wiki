@@ -31,7 +31,7 @@ public interface IMod
 }
 ```
 
-In addition to the `IMod` interface, you can add a few properties which will automatically be filled by the ParkitectNexus Client. These properties are optional.
+In addition to the `IMod` interface, you can add a few properties which will automatically be filled by the ParkitectNexus mod loader. These properties are optional.
 
 ``` cs
 class MyExampleMod : IMod
