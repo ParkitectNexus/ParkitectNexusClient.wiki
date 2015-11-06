@@ -11,7 +11,7 @@ public interface IMod
     ///     Called to indicate this instance should load its logic.
     ///     This method is called during the loading routine of a savegame or a fresh game.
     /// </summary>
-    onEnabled();
+    void onEnabled();
 
     /// <summary>
     ///     Called to indicate this instance should unload its logic.
