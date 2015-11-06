@@ -1,5 +1,5 @@
 Modding
-======
+=======
 - [Modding Guidelines](modding-guidelines)
 - [Getting Started](getting-started)
 - [Configuring mod.json](configuring-mod.json)
@@ -8,7 +8,7 @@ Modding
 - [Debugging approaches](Debugging)
 
 Custom Scenery
-======
+==============
 - [Custom scenery template](custom-scenery-template)
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
