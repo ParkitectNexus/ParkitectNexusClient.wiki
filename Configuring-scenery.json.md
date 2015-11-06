@@ -61,65 +61,65 @@ The name of the model of your post surface.
 List of maximum 4 hex colors, they represent the default color that is set in the deco window. Please read the [recolorable](Recolorable-objects) documentation.
 
 ``` json
-	"recolorableOptions": {
-		"color1": "ff0000",
-		"color2": "00ff00"
-	}
+"recolorableOptions": {
+    "color1": "ff0000",
+    "color2": "00ff00"
+}
 ```
 
 # Example with all options
 
 ``` json
-	{
-		"Bone Bench": {
-			"model": "SM_BoneBench",
-			"type": "seatingAuto",
-			"seatingOptions": {
-				"seatCount": 2.,
-				"hasBackRest": false
-			},
-			"price": 100.5
-		},
-		"Brontosaurus": {
-			"model": "SM_Brontosaurus",
-			"type": "deco",
-			"price": 100.5,
-			"grid": true,
-		    "recolorable": true,
-		    "recolorableOptions": {
-			    "color1": "ff0000",
-			    "color2": "ff0000"
-		    }
-		},
-		"Dino Poop": {
-			"model": "SM_DinoPoop",
-			"type": "deco",
-			"price": 100.5
-		},
-		"Dino Rib Cage": {
-			"model": "SM_DinoRibCage",
-			"type": "deco",
-			"price": 100.5,
-			"heightDelta": 0.25
-		},
-		"Egg Trash Can": {
-			"model": "SM_EggTrashCan",
-			"type": "trashbin",
-			"price": 100.5
-		},
-		"Jurassic Fence Broken": {
-			"type": "fence",
-			"fenceOptions": {
-				"hasPost": true,
-				"flat": "SM_JurassicFence_Broken",
-				"post": "SM_JurassicFencePost"
-			}
-			"price": 100.5
-		},
-		"Jurassic Lamp": {
-			"type": "lamp",
-			"model": "SM_WoodenFencePost",
-			"price": 100.5
-		}
-	}
+{
+    "Bone Bench": {
+        "model": "SM_BoneBench",
+        "type": "seatingAuto",
+        "seatingOptions": {
+            "seatCount": 2.,
+            "hasBackRest": false
+        },
+        "price": 100.5
+    },
+    "Brontosaurus": {
+        "model": "SM_Brontosaurus",
+        "type": "deco",
+        "price": 100.5,
+        "grid": true,
+        "recolorable": true,
+        "recolorableOptions": {
+            "color1": "ff0000",
+            "color2": "ff0000"
+        }
+    },
+    "Dino Poop": {
+        "model": "SM_DinoPoop",
+        "type": "deco",
+        "price": 100.5
+    },
+    "Dino Rib Cage": {
+        "model": "SM_DinoRibCage",
+        "type": "deco",
+        "price": 100.5,
+        "heightDelta": 0.25
+    },
+    "Egg Trash Can": {
+        "model": "SM_EggTrashCan",
+        "type": "trashbin",
+        "price": 100.5
+    },
+    "Jurassic Fence Broken": {
+        "type": "fence",
+        "fenceOptions": {
+            "hasPost": true,
+            "flat": "SM_JurassicFence_Broken",
+            "post": "SM_JurassicFencePost"
+        }
+        "price": 100.5
+    },
+    "Jurassic Lamp": {
+        "type": "lamp",
+        "model": "SM_WoodenFencePost",
+        "price": 100.5
+    }
+}
 ```
