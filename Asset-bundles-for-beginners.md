@@ -11,6 +11,7 @@ Create (or open) a new default 3d project in Unity. Drag your models into the as
 
 Replace the contents with the following script:
 
+``` cs
     using UnityEditor;
 
     public class AssetBundleExporter
@@ -21,6 +22,7 @@ Replace the contents with the following script:
             BuildPipeline.BuildAssetBundles("./");
         }
     }
+```
 
 Save the file and close MonoDevelop or Visual Studio.
 
