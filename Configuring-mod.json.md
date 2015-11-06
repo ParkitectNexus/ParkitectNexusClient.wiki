@@ -42,7 +42,7 @@ Example
 -------
 
 An exemplary configuration file could be:
-```
+``` json
 {
 	"BaseDir": "YourModFolder",
 	"EntryPoint": "YourMod.Main",
