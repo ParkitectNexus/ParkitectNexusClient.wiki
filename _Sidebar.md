@@ -9,13 +9,13 @@ Modding
 
 Custom Scenery
 --------------
-- [Custom scenery template](custom-scenery-template)
+- [Custom Scenery Template](custom-scenery-template)
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
-- [Recolorable objects](recolorable-objects)
+- [Recolorable Objects](recolorable-objects)
 
 Releasing
 ---------
-- [Preparing for release](preparing-for-release)
-- [How does it work](how-does-the-client-work)
-- [Releasing on ParkitectNexus](releasing-on-parkitectnexus)
+- [Preparing For Release](preparing-for-release)
+- [How Does It Work](how-does-the-client-work)
+- [Releasing On ParkitectNexus](releasing-on-parkitectnexus)
