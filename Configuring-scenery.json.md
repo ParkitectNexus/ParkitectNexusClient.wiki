@@ -113,7 +113,7 @@ List of maximum 4 hex colors, they represent the default color that is set in th
             "hasPost": true,
             "flat": "SM_JurassicFence_Broken",
             "post": "SM_JurassicFencePost"
-        }
+        },
         "price": 100.5
     },
     "Jurassic Lamp": {
