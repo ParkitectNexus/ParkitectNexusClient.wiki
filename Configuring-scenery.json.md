@@ -60,12 +60,16 @@ The name of the model of your post surface.
 ## Recolorable Options
 List of maximum 4 hex colors, they represent the default color that is set in the deco window. Please read the [recolorable](Recolorable-objects) documentation.
 
+``` json
 	"recolorableOptions": {
 		"color1": "ff0000",
 		"color2": "00ff00"
 	}
+```
 
 # Example with all options
+
+``` json
 	{
 		"Bone Bench": {
 			"model": "SM_BoneBench",
@@ -118,3 +122,4 @@ List of maximum 4 hex colors, they represent the default color that is set in th
 			"price": 100.5
 		}
 	}
+```
