@@ -12,16 +12,16 @@ Create (or open) a new default 3d project in Unity. Drag your models into the as
 Replace the contents with the following script:
 
 ``` cs
-    using UnityEditor;
+using UnityEditor;
 
-    public class AssetBundleExporter
+public class AssetBundleExporter
+{
+    [MenuItem("Assets/Build AssetBundles")]
+    static void BuildAllAssetBundles()
     {
-        [MenuItem("Assets/Build AssetBundles")]
-        static void BuildAllAssetBundles()
-        {
-            BuildPipeline.BuildAssetBundles("./");
-        }
+        BuildPipeline.BuildAssetBundles("./");
     }
+}
 ```
 
 Save the file and close MonoDevelop or Visual Studio.
