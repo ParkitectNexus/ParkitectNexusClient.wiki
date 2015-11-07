@@ -24,10 +24,7 @@ Some notes and advices to debug mods.
     * you have to scroll downwards if many messages were sent
   * you get red highlighted error messages
 
-[[parkitectLab.modTools] v0.0.2 "Go Manyger" Download](https://github.com/parkitectLab/modTools/releases/tag/v0.0.2)
-
-**Note: The current release shows the object browser too, the next release will offer a settings window to activate/deactive _"ModTools"_ GUI elements.**
-
+[[parkitectLab.modTools] v0.0.3 "Settina Displatos" Download](https://github.com/parkitectLab/modTools/releases/tag/v0.0.3)
 
 ## DebugNotifier approach
   * Main command uses an instance of `new DebugNotifier()`
