@@ -1,16 +1,15 @@
 Some notes and advices to debug mods.
 
 ## Basic approach
-  + Main command: 
-    - `UnityEngine.Debug.Log(...);`
-    - or `using UnityEngine;` + `Debug.Log(...);`
+  + Main command `UnityEngine.Debug.Log(...)`
+    - or `using UnityEngine;` + `Debug.Log(...)`
   + Logfile: `Parkitect\Parkitect_Data\output_log.txt`
 
 **Consequences:** 
 
  + you have to open the TXT file manually and scroll to the end
  + you have to reopen the TXT file on each update 
-   - or you have to use e.g. _"Notepad++"_ with a _"Document monitor"_ plugin
+   - or you have to use e.g. _Notepad++_ with a _Document monitor_ plugin
 
 ## ModTools approach
   + Main Command: Same as above
