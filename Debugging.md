@@ -9,7 +9,7 @@ Some notes and advices to debug mods.
 
  + you have to open the TXT file manually and scroll to the end
  + you have to reopen the TXT file on each update 
-   - or you have to use e.g. _Notepad++_ with a _Document monitor_ plugin
+   - or you have to use e.g. "Notepad++" with a "Document monitor" plugin
 
 ## ModTools approach
   + Main Command: Same as above
