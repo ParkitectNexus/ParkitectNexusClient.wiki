@@ -19,7 +19,7 @@ The texture has all the colors that you can use with custom colors. In the botto
     Color 4 Color 3
     Color 2 Color 1
 
-For example, the slanted wooden support will be fully recolorable. Thus we will set all UVs to the red zone on the bottom right corner like in the following image. Yes, UVs will be very compressed. but because of Parkitect's art design, it won't matter.
+For example, the slanted wooden support will be fully recolorable. Thus we will set all UVs to the red zone on the bottom right corner like in the following image. Yes, UVs will be very compressed, but because of Parkitect's art design, it won't matter.
 
 ![UVsExample](http://i.imgur.com/BhTducf.png)
 
@@ -27,18 +27,20 @@ If you don't know how to map UV's, please search tutorials for your own modeling
 
 Next we have to configure the [scenery.json](configuring-scenery.json) file to add in the custom colors. Because we used the red pixel, we need to use "color 1" on the json file. For the model, it ended up like the following
 
-`{
-  "Diagonal Support": {
-    "model": "SM_SlantedSupport",
-    "type": "deco",
-    "price": 5.0,
-    "grid": true,
-    "heightDelta": 0.5,
-    "recolorable": true,
-    "recolorableOptions": {
-      "color1": "462000",
+    {
+      "Diagonal Support": {
+        "model": "SM_SlantedSupport",
+        "type": "deco",
+        "price": 5.0,
+        "grid": true,
+        "heightDelta": 0.5,
+        "recolorable": true,
+        "recolorableOptions": {
+          "color1": "471f00",
+        }
+      }
     }
-  }
-}`
 
 The hexadecimal number is the default color for the game when you first launch it. In my case '462000' is brown. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - F5. 
+
+In-Game
