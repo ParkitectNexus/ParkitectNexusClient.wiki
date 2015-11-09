@@ -44,6 +44,8 @@ Testing
 ---------
 You first have to compile your custom Scenery. This is done automatically when you launch parkitect with the Nexus Client. Run the game with the client. Your mod should show up there. The scenery.json file doesn't need to be compiled. This means you can edit the json file and launch the game from the normal exe.
 
+You don't need to exit the game if you are modifying the json file. Modify it in your text editor. In parkitect press ctrl - F5 to hot reload all mods.
+
 Releasing
 ---------
 When you're done, make sure to set the name of your mod in mod.json. See [this](Preparing-for-release) page on how to release your mod.
