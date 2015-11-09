@@ -36,11 +36,13 @@ Next we have to configure the [scenery.json](configuring-scenery.json) file to a
         "heightDelta": 0.5,
         "recolorable": true,
         "recolorableOptions": {
-          "color1": "471f00"
+          "color1": "#471f00"
         }
       }
     }
 
-The hexadecimal number is the default color for the game when you first launch it. In my case '462000' is brown. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - F5. 
+The hexadecimal number is the default color for the game when you first launch it. In my case '462000' is brown. Don't forget the hashtag symbol '#'. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - F5. 
 
-In-Game
+# Finished
+And now you can have custom colors for your models! Congratulations!
+![Done!](http://i.imgur.com/A0OGysD.png)
