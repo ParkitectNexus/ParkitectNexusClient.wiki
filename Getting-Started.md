@@ -48,7 +48,8 @@ private IEnumerator SpawnGuests()
 ```
 
 Don't forget the imports at the top of your file:
-```
+
+``` c#
 using UnityEngine;
 using System.Collections;
 ```
