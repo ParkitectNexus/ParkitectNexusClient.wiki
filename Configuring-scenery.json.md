@@ -1,6 +1,16 @@
+- [Introduction](#introduction)
+- [Options](#options)
+- [Sub-Options](#sub-options)
+- [Example](#example)
+
+---
+
+Introduction
+------------
 The scenery.json needs to have a json array with all the scenery you want to include ingame. The key of every entry is the name of the model ingame. **It must be unique**.
 
-# Options
+Options
+-------
 These are the settings that you can give to your scenery.
 
 **model** (string) **(required)**
@@ -33,13 +43,15 @@ The type of your model, can be:
 - lamp
 - fence
 
-## Difference seating and seatingAuto
+### Difference between seating and seatingAuto
+
 For most seatings, seatingAuto will be enough. This type will create 1 or 2 seats on default positions. If you have a special seat, like a round bench. You need to use the type seating. Make sure that this game object has child game objects of where the seats are. They need to be named Seat1, Seat2 etc.
 
-# Suboptions
+Sub-Options
+-----------
 With some scenery types, you need to specify another set of options. Currently only for seatings and fences. See the example on how to specify these options.
 
-## Seating options
+### Seating Options
 
 **seatCount** (decimal) (only required for type seating_auto)
 Can be 1 or 2, this will create 1/2 seats on default positions.
@@ -57,7 +69,7 @@ The name of the model of your flat surface.
 **post** (string) **(required if hasPost is true)**
 The name of the model of your post surface.
 
-## Recolorable Options
+### Recolorable Options
 List of maximum 4 hex colors, they represent the default color that is set in the deco window. Please read the [recolorable](Recolorable-objects) documentation.
 
 ``` json
@@ -67,7 +79,9 @@ List of maximum 4 hex colors, they represent the default color that is set in th
 }
 ```
 
-# Example with all options
+Example
+-------
+Below you'll find an exemplary scenery.json which uses all available options.
 
 ``` json
 {
