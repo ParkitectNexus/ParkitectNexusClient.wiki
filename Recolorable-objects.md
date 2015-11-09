@@ -9,7 +9,7 @@ Scenery that you made can be recolored just like the in-game items that are reco
 # Texuring
 When you've made your model, use the texture you just downloaded to map the colors to your model. The texure to use is 256palette.tga it looks like this. 
 
-![3200 zoomed in](http://imgur.com/Q1SSCiJ)
+![3200 zoomed in](http://i.imgur.com/Q1SSCiJ.png)
 
 The texture has all the colors that you can use with custom colors. In the bottom right of the texture you see 4 special colors. Those are the pixels you can map that are recolored in-game. The pixels are in the following order:
 
