@@ -3,6 +3,7 @@
 - [Setup](#setup)
 - [Creating Asset Bundles](#creating-asset-bundles)
 - [Configuring Your Models](#configuring-your-models)
+- [Testing](#testing)
 - [Releasing](#releasing)
 - [Tips](#tips)
 
@@ -41,7 +42,7 @@ Here you can configure all your models, change the `model` value from cube_model
 See [this](configuring-scenery.json) page for all the scenery.json options.
 
 Testing
----------
+-------
 You first have to compile your custom Scenery. This is done automatically when you launch parkitect with the Nexus Client. Run the game with the client. Your mod should show up there. The scenery.json file doesn't need to be compiled. This means you can edit the json file and launch the game from the normal exe.
 
 You don't need to exit the game if you are modifying the json file. Modify it in your text editor. In parkitect press ctrl - F5 to hot reload all mods.
