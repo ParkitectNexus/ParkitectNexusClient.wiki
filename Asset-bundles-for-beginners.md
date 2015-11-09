@@ -1,6 +1,6 @@
-- (Introduction)[#introduction]
-- (Requirements)[#requirements]
-- (How To)[#how-to]
+- [Introduction](#introduction)
+- [Requirements](#requirements)
+- [How To](#how-to)
 
 Introduction
 --------------
