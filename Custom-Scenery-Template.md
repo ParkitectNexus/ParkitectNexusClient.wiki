@@ -20,7 +20,7 @@ Requirements
 
 Setup
 -----
-Make sure that your Parkitect Game has a subfolder named mods. This folder will contain all your downloaded mods and the ones you are going to be developing.
+Make sure that your Parkitect Game has a subfolder named pnmods. This folder will contain all your downloaded mods and the ones you are going to be developing.
 
 Create a new subfolder in the mods directory with the name of your scenery pack eg. JurassicWorld, download the [CustomSceneryModTemplate](https://github.com/ParkitectNexus/CustomSceneryModTemplate) repository and extract its contents into your newly created folder.
 
