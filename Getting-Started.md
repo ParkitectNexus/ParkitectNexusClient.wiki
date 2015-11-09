@@ -82,9 +82,11 @@ public string Description
 }
 ```
 Don't forget the imports at the top of your file:
-```
+
+``` c#
 using UnityEngine;
 ```
+
 The method `onEnabled` will be called when the game is loading a level, before the loading of the save starts. `onDisabled` will be called when the player quits the game, just before saving. The Mod Loader will automatically register your mod to the game (provided that the user has enabled the mod).
 
 You need to make sure onDisabled actually cleans up all the things you added or changed, otherwise the game might crash when the user loads a new game and [hot reloading][hot reloading] won't work and that will make mod development a lot harder.
