@@ -1,3 +1,10 @@
+- [IMod Interface](#imod-interface)
+- [ParkitectNexus Additions](#parkitectnexus-additions)
+
+---
+
+IMod Interface
+--------------
 The IMod interface can be found in`(Game Directory)/Parkitect_Data/Managed/Assembly-CSharp.dll` and looks roughly like this:
 
 
@@ -31,6 +38,8 @@ public interface IMod
 }
 ```
 
+ParkitectNexus Additions
+------------------------
 In addition to the `IMod` interface, you can add a few properties which will automatically be filled by the ParkitectNexus mod loader. These properties are optional.
 
 ``` cs
