@@ -1,12 +1,22 @@
-# Intro
+- [Introduction](#introduction)
+- [Requirements](#requirements)
+- [Texuring](#texturing)
+- [Finished](#finished)
+
+---
+
+Introduction
+------------
 Scenery that you made can be recolored just like the in-game items that are recolorable.
 
-# Requirements
+Requirements
+------------
 - Modeling
 - [This](https://github.com/ParkitectNexus/CustomSceneryModTemplate/raw/master/256palette.tga) texture
 - UV Mapping skills
 
-# Texuring
+Texuring
+--------
 When you've made your model, use the texture you just downloaded to map the colors to your model. The texure to use is the 256palette.tga in the mod template, it looks like this: 
 
 ![3200 zoomed in](http://i.imgur.com/Q1SSCiJ.png)
@@ -41,6 +51,7 @@ Next we have to configure the [scenery.json](configuring-scenery.json) file to a
 
 The hexadecimal number is the default color for the game when you open the color picker. In my case '#471f00' is brown, **the # in front of it is required**. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - F5.
 
-# Finished
+Finished
+--------
 Now you have custom colors for your models! Congratulations!
 ![Done!](http://i.imgur.com/A0OGysD.png)
