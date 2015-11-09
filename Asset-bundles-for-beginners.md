@@ -1,12 +1,19 @@
-# Intro
+- (Introduction)[#introduction]
+- (Requirements)[#requirements]
+- (How To)[#how-to]
+
+Introduction
+--------------
 Asset bundles are unity's way of providing game assets to the game after a game has been released. It's meant for DLC or expansion packs. But that can be used for modding also!
 
-# Requirements
+Requirements
+------------
 - 3D Models
 - Unity 5+
 - Default unity layout is recommended for this tutorial.
 
-# How-to
+How To
+------
 Create (or open) a new default 3d project in Unity. Drag your models into the asset folder (found in the project tab, bottom left). Right click on the asset folder > create > C# Script and call it AssetBundleExporter. Double click that file, now monodevelop or visual studio will open.
 
 Replace the contents with the following script:
