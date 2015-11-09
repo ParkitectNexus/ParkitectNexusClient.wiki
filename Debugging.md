@@ -1,6 +1,15 @@
+- [Introduction](#introduction)
+- [Basic Approach](#basic-approach)
+- [ModTools Approach](#modtools-approach)
+- [ModTools.Debug Approach](#modtoolsdebug-approach)
+---
+
+Introduction
+------------
 Some notes and advices to debug mods.
 
-## Basic approach
+Basic Approach
+--------------
   + Main command `UnityEngine.Debug.Log(...)`
     - or `using UnityEngine;` + `Debug.Log(...)`
   + Logfile: `Parkitect\Parkitect_Data\output_log.txt`
@@ -11,7 +20,8 @@ Some notes and advices to debug mods.
  + you have to reopen the TXT file on each update 
    - or you have to use e.g. "Notepad++" with a "Document monitor" plugin
 
-## ModTools approach
+ModTools Approach
+-----------------
   + Main Command: Same as above
   + Open the _"ModTools_" GUI with a _"Console"_ inside the game
     - use the key _BackQuote_ to toggle it
@@ -25,7 +35,8 @@ Some notes and advices to debug mods.
 
 [[parkitectLab.modTools] v0.0.3 "Settina Displatos" Download](https://github.com/parkitectLab/modTools/releases/tag/v0.0.3)
 
-## ModTools.Debug approach
+ModTools.Debug Approach
+-----------------------
   + Main command `Debug.LogMT(string text)`
    - or `Debug.LogMTn(List<string> texts)`
    - or `Debug.LogMT(string[] names, string[] values)`
