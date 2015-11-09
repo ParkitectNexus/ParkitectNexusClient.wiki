@@ -36,7 +36,7 @@ Next we have to configure the [scenery.json](configuring-scenery.json) file to a
         "heightDelta": 0.5,
         "recolorable": true,
         "recolorableOptions": {
-          "color1": "471f00",
+          "color1": "471f00"
         }
       }
     }
