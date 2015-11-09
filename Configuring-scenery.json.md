@@ -74,8 +74,8 @@ List of maximum 4 hex colors, they represent the default color that is set in th
 
 ``` json
 "recolorableOptions": {
-    "color1": "ff0000",
-    "color2": "00ff00"
+    "color1": "#ff0000",
+    "color2": "#00ff00"
 }
 ```
 
