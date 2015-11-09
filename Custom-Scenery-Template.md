@@ -24,7 +24,7 @@ Make sure that your Parkitect Game has a subfolder named pnmods. This folder wil
 
 Create a new subfolder in the mods directory with the name of your scenery pack eg. JurassicWorld, download the [CustomSceneryModTemplate](https://github.com/ParkitectNexus/CustomSceneryModTemplate) repository and extract its contents into your newly created folder.
 
-Now start the ParkitectNexus Client and check if you're mod is enabled. If you're mod isn't listed, make sure that you extracted the template in the right folder. The client reads the mod.json so check if it can be found in `Parkitect/mods/(your mod name)/mod.json`
+Now start the ParkitectNexus Client and check if you're mod is enabled. If you're mod isn't listed, make sure that you extracted the template in the right folder. The client reads the mod.json so check if it can be found in `Parkitect/pnmods/(your mod name)/mod.json`
 
 Start the game, if everything is installed correctly, you should have a new deco object called 'Cube' in the deco window.
 
