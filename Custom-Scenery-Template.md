@@ -40,6 +40,10 @@ Here you can configure all your models, change the `model` value from cube_model
 
 See [this](configuring-scenery.json) page for all the scenery.json options.
 
+Testing
+---------
+You first have to compile your custom Scenery. This is done automatically when you launch parkitect with the Nexus Client. Run the game with the client. Your mod should show up there. The scenery.json file doesn't need to be compiled. This means you can edit the json file and launch the game from the normal exe.
+
 Releasing
 ---------
 When you're done, make sure to set the name of your mod in mod.json. See [this](Preparing-for-release) page on how to release your mod.
