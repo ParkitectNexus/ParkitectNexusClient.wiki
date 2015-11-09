@@ -1,4 +1,4 @@
-- [Intro](#intro)
+- [Introduction](#introduction)
 - [Requirements](#requirements)
 - [Setup](#setup)
 - [Creating Asset Bundles](#creating-asset-bundles)
@@ -7,8 +7,8 @@
 - [Releasing](#releasing)
 - [Tips](#tips)
 
-Intro
------
+Introduction
+------------
 The custom scenery mod template is meant for people who want to add scenery to Parkitect, but don't have the coding skills to do that. The template is making it as easy as possible for designers to get their models in the game.
 
 Requirements
