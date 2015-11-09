@@ -2,6 +2,8 @@
 - [Requirements](#requirements)
 - [How To](#how-to)
 
+---
+
 Introduction
 --------------
 Asset bundles are unity's way of providing game assets to the game after a game has been released. It's meant for DLC or expansion packs. But that can be used for modding also!
