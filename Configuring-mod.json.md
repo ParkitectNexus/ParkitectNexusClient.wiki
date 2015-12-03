@@ -3,7 +3,7 @@
 
 ---
 
-The mod.json file contains information about the mod and how to [Mod Loader](mod-loader) should load this mod. 
+The mod.json file contains information about the mod and how to Mod Loader should load this mod. 
 
 Options
 -------
