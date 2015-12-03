@@ -21,9 +21,6 @@ The compiler version used when compiling the mod. The default value is `"v4.0"`.
 **CodeFiles** (string[]) *(optional)* \*  
 A list of .cs files containing the mod logic. The default value is `[]`.
 
-**EntryPoint** (string) **(required)**  
-The fully qualifid name of your entry point class. This class must implement `IMod`.
-
 **IsDevelopment** (boolean) *(optional)*  
 If set to true the client will recompile this mod at every launch. While set to true the mod can't be uninstalled either. The Mod Launcher will automatically reset this value to false once it has been installed by another user.
 
@@ -45,7 +42,6 @@ An exemplary configuration file could be:
 ``` json
 {
 	"BaseDir": "YourModFolder",
-	"EntryPoint": "YourMod.Main",
 	"IsDevelopment": true,
 	"Name": "Your First Mod",
 	"Project": "YourMod.csproj"
