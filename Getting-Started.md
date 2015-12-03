@@ -16,9 +16,9 @@ Creating your first mod is peanuts. You'll only need a few things.
 
 Setup
 -----
-Make sure that your Parkitect Game has a subfolder named `mods`. This folder will contain all your downloaded mods and the ones you are going to be developing.
+Make sure that your Parkitect Game has a subfolder named `pnmods`. This folder will contain all your downloaded mods and the ones you are going to be developing.
 
-Create a new subfolder in the `mods` directory, download the [ModTemplate repository] and extract its contents into your newly created folder. 
+Create a new subfolder in the `pnmods` directory, download the [ModTemplate repository] and extract its contents into your newly created folder. 
 
 Next we'll be starting a new project in your C# IDE. To do this in Visual Studio, open Visual Studio, go to 'File' > 'New' > 'Project From Existing Code'. In the newly opened window set the project type to 'Visual C#' and click on Next. Click on the '...' button next to 'Where are the files?' and navigate to your newly created folder. Under 'Specify the details for your new project' set the name of your mod and make sure that the output type is set to 'Class Library'. Now click on Finish.
 
