@@ -33,6 +33,12 @@ The unit step in which this item can be risen with the shift key. Disabled if no
 
 If this object is recolorable, please read the [recolorable](Recolorable-objects) documentation.
 
+**gridSubdivision** (float) (optional, only works with deco type)
+The default grid size per tile on where this object is placed on. When placing a deco in-game, press alt + 1/2/3 etc. for an example. Default: 1
+
+**snapCenter** (boolean) (optional, only works with deco type)
+If this items snaps to the center of the gridSubdivion, if false, snaps to corners. Default: true
+
 **type** (string) **(required)**
 
 The type of your model, can be: 
@@ -108,7 +114,9 @@ Below you'll find an exemplary scenery.json which uses all available options.
     "Dino Poop": {
         "model": "SM_DinoPoop",
         "type": "deco",
-        "price": 100.5
+        "price": 100.5,
+        "snapCenter": false,
+        "gridSubdivision": 4.0
     },
     "Dino Rib Cage": {
         "model": "SM_DinoRibCage",
