@@ -80,7 +80,10 @@ public string Description
 {
     get { return "Mod description"; }
 }
+
+public string Identifier{ get; set; }
 ```
+
 Don't forget the imports at the top of your file:
 
 ``` c#
