@@ -35,6 +35,11 @@ public interface IMod
     ///     Gets the description of this instance.
     /// </summary>
     string Description { get; }
+
+    /// <summary>
+    ///     Gets an unique identifier of this mod.
+    /// <summary>
+    string Identifier{ get; }
 }
 ```
 
@@ -50,13 +55,13 @@ public class MyExampleMod : IMod
     /// <summary>
     ///     Gets the path to the installation directory of this mod.
     /// <summary>
-    /// <remarks>This property is automatically set by the ParkitectNexus Client.</remarks>
+    /// <remarks>If a setter is implemented, this property is automatically set by the ParkitectNexus Client.</remarks>
     public string Path { get; set; }
 
     /// <summary>
-    ///     Gets a unique identifier of this mod.
+    ///     Gets an unique identifier of this mod.
     /// <summary>
-    /// <remarks>This property is automatically set by the ParkitectNexus Client.</remarks>
+    /// <remarks>If a setter is implemented, this property is automatically set by the ParkitectNexus Client.</remarks>
     public string Identifier { get; set; }
 }
 ```
