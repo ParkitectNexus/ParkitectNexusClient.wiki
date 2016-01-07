@@ -13,6 +13,7 @@ Custom Scenery
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
 - [Recolorable Objects](recolorable-objects)
+- [Sketchup UV Mapping (recoloring)](Recoloring-in-sketchup)
 
 Releasing
 ---------
