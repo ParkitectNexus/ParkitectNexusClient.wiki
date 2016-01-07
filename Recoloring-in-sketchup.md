@@ -1,6 +1,6 @@
 # Intro
 
-Many people use Sketchup for their modeling, unfortunately Sketchup doesn't support UV mapping. At least not in the form that Parkitect needs. But don't get your hopes down, [Kenney](https://parkitectnexus.com/user/Kenney) wrote a Sketchup plugin to fix this issue quite easily.
+Many people use Sketchup for their modeling, unfortunately Sketchup doesn't support UV mapping. At least not in the form that Parkitect needs. But don't cry, [Kenney](https://parkitectnexus.com/user/Kenney) wrote a Sketchup plugin to fix this issue quite easily.
 
 # Requirements
 
