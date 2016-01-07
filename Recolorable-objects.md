@@ -49,7 +49,7 @@ Next we have to configure the [scenery.json](configuring-scenery.json) file to a
       }
     }
 
-The hexadecimal number is the default color for the game when you open the color picker. In my case '#471f00' is brown, **the # in front of it is required**. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - F5.
+The hexadecimal number is the default color for the game when you open the color picker. In my case '#471f00' is brown, **the # in front of it is required**. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - R.
 
 Finished
 --------
