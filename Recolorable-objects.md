@@ -33,7 +33,7 @@ For example, the slanted wooden support will be fully recolorable. Thus we will 
 
 ![UVsExample](http://i.imgur.com/BhTducf.png)
 
-If you don't know how to map UV's, please search tutorials for your own modeling program. 
+If you don't know how to map UV's, please search tutorials for your own modeling program. Thanks to Kenney, there is now an easy way to map UV's in Sketchup, read [this tutorial](Recoloring-in-sketchup).
 
 Next we have to configure the [scenery.json](configuring-scenery.json) file to add in the custom colors. Because we used the red pixel, we need to use "color 1" on the json file. For the model, it ended up like the following
 
