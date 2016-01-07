@@ -32,7 +32,7 @@ Now make a copy of modTemplate.skp, as this is your base file for every Parkitec
 
 When you use the template there is a flat panel in the center of your project, this is 1m. When you're done and import your model in Parkitect, this square will be exactly 1 tile.
 
-![https://i.imgur.com/skOch2p.png](panel)
+![panel](https://i.imgur.com/skOch2p.png)
 
 Now create the model you want to make, let's start with an easy cube.
 
@@ -44,7 +44,7 @@ Make sure you have read the [recolorable objects](recolorable-objects) documenta
 
 In sketchup open the paint bucket and go to Materials > In Model (see image). Here you'll see those 4 colors. Choose red, color 1, apply this color on every face of your model you want to. Repeat for the other colors if you need more.
 
-![https://i.imgur.com/WNw7XP2.png](in model colors)
+![in model colors](https://i.imgur.com/WNw7XP2.png)
 
 When you're done with coloring, click tools > Parkitect Recoloring. The plugin will now replace the chosen colors with a proper uv map. When it's done it will show you this dialog:
 
