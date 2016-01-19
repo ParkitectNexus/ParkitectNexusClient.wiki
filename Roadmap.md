@@ -6,8 +6,6 @@
 
 ---
 
-**THIS DOCUMENT IS A WORK-IN-PROGRESS AND HAS NOT YET BEEN FINALISED**
-
 Introduction
 ------------
 This document describes the ParkitectNexus Client roadmap.
