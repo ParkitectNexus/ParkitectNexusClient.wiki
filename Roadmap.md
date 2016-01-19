@@ -28,7 +28,7 @@ The application front-ends will be redesigned for all platforms, to improve upon
   - Set default launch options (e.g. development mods only?)
   - Upload log
   - Open/view log
-- A log viewer
+- A log viewer for client errors
 - A clear error view when a mod compilation failed
 
 Data-layer Improvements
