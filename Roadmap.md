@@ -41,6 +41,7 @@ Since the data layer was hacked together over time (which has actually been done
 
 - (M) Move as much as possible common logic to the data layer [#27]
 - (M) A download queue [#8]
+- (S) Via the API, fetch an image for installed mods [#10]
 - (C) Improve testability and write unit tests for most, if not all, classes and methods [#12]
 - (C) Check if the data structure has been implemented logically and improve if necessary [#22]
 - (S) Change parkitectnexus URI protocol to use asset identifiers instead of full name/type/id instructions [#28]
