@@ -24,7 +24,7 @@ Version 2013 and newer: Open a new Finder window, press and hold the Option key 
 Version 8 and older: [YOUR USER NAME]/Library/Application Support/Google SketchUp #/SketchUp/plugins
 ```
 
-After installing, open the colorMaterials.rb with a texteditor, on line 5 you'll find the paletteLocation variable, change it to the **full** path to 256palette.tga in your downloaded repo. Like: `$paletteLocation = "C:\Users\luukh\Projects\SketchupUVMapper\256palette.tga"` and save the file.
+After installing, open the colorMaterials.rb with a texteditor, on line 5 you'll find the paletteLocation variable, change it to the **full** path to 256palette.tga in your downloaded repo. Like: `$paletteLocation = "C:/Users/luukh/Projects/SketchupUVMapper/256palette.tga"` and save the file. **Use forward slashes**
 
 Now make a copy of modTemplate.skp, as this is your base file for every Parkitect model, so you want to keep this clean. Open your copied file with Sketchup, if the plugin is installed correctly you'll now find a new action in the menubar at tools > Parkitect recoloring. If this is not here, check if your plugin is installed on the right location.
 
