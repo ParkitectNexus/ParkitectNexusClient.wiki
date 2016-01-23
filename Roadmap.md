@@ -48,6 +48,7 @@ New Features
 ------------
 Over time we have thought up a few new features:
 
+- (M) Mod dependencies [#35]
 - (S) Uploading of blueprints/savegames [#29]
 - (S) Subscriptions [#30]
   - Authentication
