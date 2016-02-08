@@ -25,7 +25,7 @@ The application front-ends will be redesigned for all platforms, to improve upon
 - (M) All features should be easily accessible
 - (M) Tile based overview of installed mods, blueprints and saves
 - (S) Option to upload blueprints or saves to PN
-- (M) A simple screen for changing options, and use development options
+- (S) A simple screen for changing options, and use development options
   - Switch for logging level
   - Set default launch options (e.g. development mods only?)
   - Upload log
