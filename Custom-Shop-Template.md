@@ -10,6 +10,8 @@
 Intorduction
 -------
 
+The custom scenery mod template is meant for people who want to add shops to Parkitect, but don't have the coding skills to do that. The template is making it as easy as possible for designers to get their shops in the game. please refer to the Scenery template if you are unsure about requirements and configuration. [Custom Scenery Template](custom-scenery-template)
+
 The template can be found [here](https://github.com/pollend/Parkitect_CustomShops_Template).
 
 
