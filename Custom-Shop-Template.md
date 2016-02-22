@@ -6,11 +6,12 @@
 - [Ongoing](#ongoing)
 - [Ingredients](#ingredients)
 - [Effects](#effects)
+- [Sample](#sample)
 
 Intorduction
 -------
 
-The custom scenery mod template is meant for people who want to add shops to Parkitect, but don't have the coding skills to do that. The template is making it as easy as possible for designers to get their shops in the game. please refer to the Scenery template if you are unsure about requirements and configuration. [Custom Scenery Template](custom-scenery-template)
+The custom scenery mod template is meant for people who want to add shops to Parkitect, but don't have the coding skills to do that. The template is making it as easy as possible for designers to get their shops in the game. Please refer to the Scenery template if you are unsure about requirements and configuration outside of just configuring the json file. [Custom Scenery Template](custom-scenery-template)
 
 The template can be found [here](https://github.com/pollend/Parkitect_CustomShops_Template).
 
@@ -120,3 +121,60 @@ The state that this affect is applied to
 **amount** (float) **(required and bounded between -1 and 0)**
 
 The amount that this effect lowers the associated stat.
+
+
+Sample
+-------
+
+```json
+{
+	"cube" : {
+		"model":"model1",
+		"price": 20.5,
+		"products": {
+			"A": {
+                "model":"model2",
+                "price": 1.5,
+                "type" : "wearable",
+                "bodylocation" : "head",
+                "hideonrides" : false,
+                "hidehair" : true,
+                "ingredients": {
+                    "ingredient2" :{
+                     "price": 1.0,
+                     "amount" : 10.0,
+                     "tweakable" : false
+                    },
+                    "ingredient1" :{
+                     "price": 1.0,
+                     "amount" : 1.0,
+                     "tweakable" : true
+                    }
+                }
+            },
+			"B": {
+				"model":"model3",
+				"price": 1.5,
+				"type" : "consumable",
+				"temprature" : "hot",
+                "hand" : "left",
+				"consumeanimation" : "generic", 
+				"portions" : 10,
+				"ingredients": {
+					"ingredient1" :{
+					 "price": 1.0,
+					 "amount" : 1.0,
+					"tweakable" : false,
+					"effects": [
+					{
+						"affectStat" : "hunger",
+						"amount" : -.9
+					}]
+						
+					}
+				}
+			}
+		}
+	}
+}
+```
