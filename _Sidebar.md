@@ -9,7 +9,7 @@ Modding
 
 Custom Shops
 --------------
-- [Custom Shop Template](Custom-Scenery-Template)
+- [Custom Shop Template](Custom-Shop-Template)
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Recolorable Objects](recolorable-objects)
 - [Sketchup UV Mapping (recoloring)](Recoloring-in-sketchup)
