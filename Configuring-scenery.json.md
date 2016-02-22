@@ -17,6 +17,10 @@ These are the settings that you can give to your scenery.
 
 The name of the model/gameobject in your asset bundle
 
+**category** (string)
+
+The category of your object
+
 **price** (decimal) **(required)**
 
 The price of your item, **must be a decimal**, 100.0 works, 100 does not.
@@ -93,6 +97,7 @@ Below you'll find an exemplary scenery.json which uses all available options.
 {
     "Bone Bench": {
         "model": "SM_BoneBench",
+        "category": "Preview",
         "type": "seatingAuto",
         "seatingOptions": {
             "seatCount": 2.,
