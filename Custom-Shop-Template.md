@@ -46,7 +46,7 @@ The price of the associated product.
 
 **type** (wearable/consumable/ongoing) **(required)**
 
-There are three types of products sold from the game and they include [Wearable](wearable)/[Consumable](consumable)/[Ongoing](ongoing). Only consumable and ongoing product have an affect on the stats of the associated npc. Consumable products apply the effect when they are consumed while ongoing products will apply the effect overtime.
+There are three types of products sold from the game and they include [Wearable](#wearable)/[Consumable](#consumable)/[Ongoing](#ongoing). Only consumable and ongoing product have an affect on the stats of the associated npc. Consumable products apply the effect when they are consumed while ongoing products will apply the effect overtime.
 
 **hand** (left/right)
 
