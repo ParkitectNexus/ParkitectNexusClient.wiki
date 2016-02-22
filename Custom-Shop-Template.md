@@ -29,9 +29,9 @@ The name of the model/gameobject in the asset bundle.
 
 Denotes the price of the shop.
 
-**products** (Object) **(required)**
+**products** (key : object) **(required)**
 
-This is a key value array of the products that will be sold from the given shop.
+the key is associated with the name of the produce. the section below this one will cover the basic configuration of a product.
 
 Products
 --------
@@ -46,11 +46,15 @@ The price of the associated product.
 
 **type** (wearable/consumable/ongoing) **(required)**
 
-There are three types of products sold from the game and they include wearable/consumable/ongoing. Only consumable and ongoing product have an affect on the stats of the associated npc. Consumable products apply the affect when they are consumed while ongoing products will apply the affect overtime.
+There are three types of products sold from the game and they include [Wearable](wearable)/[Consumable](consumable)/[Ongoing](ongoing). Only consumable and ongoing product have an affect on the stats of the associated npc. Consumable products apply the effect when they are consumed while ongoing products will apply the effect overtime.
 
 **hand** (left/right)
 
-Denotes where which hand the product will appear in.
+Denotes which hand the product will appear in.
+
+**ingredients** (key : object) **(required)**
+
+the key is associated with the name of the ingredient associated with the product. please refer to the [Ingredients](ingredients) section for more information about configuration.
 
 Wearable
 --------
