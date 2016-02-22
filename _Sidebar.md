@@ -7,6 +7,10 @@ Modding
 - [Reload mod while developing](hot-reload)
 - [Debugging approaches](Debugging)
 
+Custom Shops
+--------------
+- [Custom Shop Template](Custom-Scenery-Template)
+
 Custom Scenery
 --------------
 - [Custom Scenery Template](custom-scenery-template)
