@@ -7,16 +7,10 @@ Modding
 - [Reload mod while developing](hot-reload)
 - [Debugging approaches](Debugging)
 
-Custom Shops
---------------
-- [Custom Shop Template](Custom-Shop-Template)
-- [Beginner Asset Bundles](asset-bundles-for-beginners)
-- [Recolorable Objects](recolorable-objects)
-- [Sketchup UV Mapping (recoloring)](Recoloring-in-sketchup)
-
-Custom Scenery
+Custom Objects
 --------------
 - [Custom Scenery Template](custom-scenery-template)
+- [Custom Shop Template](Custom-Shop-Template)
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
 - [Recolorable Objects](recolorable-objects)
