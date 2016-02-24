@@ -1,4 +1,4 @@
-- [Intorduction](#Intorduction)
+- [Introduction](#Introduction)
 - [Options](#options)
 - [Products](#products)
 - [Wearable](#wearable)
@@ -8,7 +8,7 @@
 - [Effects](#effects)
 - [Sample](#sample)
 
-Intorduction
+Introduction
 -------
 
 The custom scenery mod template is meant for people who want to add shops to Parkitect, but don't have the coding skills to do that. The template is making it as easy as possible for designers to get their shops in the game. Please refer to the Scenery template if you are unsure about requirements and configuration outside of just configuring the json file. [Custom Scenery Template](custom-scenery-template)
