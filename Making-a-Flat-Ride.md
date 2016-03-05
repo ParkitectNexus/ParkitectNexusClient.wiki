@@ -2,6 +2,8 @@ This is going to walk you through how to make a *very* basic Flat Ride. It won't
 
 The ride we're going to make is going to be a little 1x1 white box on a larger pad. Guests will walk up to the box, disappear inside of it, and then pop out a little while later.
 
+![It's bigger on the inside.](http://i.imgur.com/S8qEUhm.jpg)
+
 This tutorial does expect that you have at least a working knowledge of how the Unity Engine works -- namely, how `GameObjects` and `Components` work.
 
 # Getting Started
