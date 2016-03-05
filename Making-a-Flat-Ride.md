@@ -464,3 +464,45 @@ And people can navigate in/out of it:
 ![Guests didn't get stuck!](http://i.imgur.com/bWo2b4h.jpg)
 
 Those little colored squares on the asphalt are our debugging information, telling us where the waypoints are, where the edges are, and where the Rabbit Hole squares are. You can get rid of them by going to `LoadFlatRide` in our `MagicSquareLoader` class and changing `SetWaypoints(asset, true);` to `SetWaypoints(asset, false);`
+
+If you made it this far, congratulations! You did it! It works! That being said, there is a bug...
+
+# Bounding Box
+
+If you play around with it for a bit, you'll notice that you can build on top of the path! This is because we haven't set up a Bounding Box yet, but it's an easy fix. Let's return to our `MagicSquareLoader` class:
+
+	public void LoadFlatRide()
+	{
+		GameObject asset = LoadRideModel();
+		asset.AddComponent<Waypoints>();
+		SetWaypoints(asset, false);
+		asset.transform.position = new Vector3(0, 999, 0);
+
+		InitializeRideData(asset);
+
+		BuildableObject buildableObject = asset.GetComponent<BuildableObject>();
+		buildableObject.dontSerialize = true;
+		buildableObject.isPreview = true;
+
+		AssetManager.Instance.registerObject(asset.GetComponent<FlatRide>());
+
+		AddBoundingBox(asset, xSize, ySize);
+	}
+
+	public void AddBoundingBox(GameObject asset, float x, float z)
+	{
+			BoundingBox bb = asset.AddComponent<BoundingBox>();
+			bb.isStatic = false;
+			bb.layers = BoundingVolume.Layers.Buildvolume;
+			Bounds b = new Bounds();
+			b.center = new Vector3(0, 1, 0);
+			b.size = new Vector3(x - .01f, 2, z - .01f);
+			bb.setBounds(b);
+			bb.isStatic = true;
+	}
+
+We just added one line at the end of `LoadFlatRide` that loaded a Bounding Box. This Bounding Box is just a little smaller than our ride's base, so now other objects can block our ride from being built.
+
+# You Did It!
+
+Yay! You did it! Now, if you'd like, you can use AssetBundles to add models and animations to your ride. You can also play around with some of the settings and experiment to see what you can do -- we've only barely scratched the surface of what's possible.
