@@ -6,6 +6,8 @@ When you've made your asset bundles you can include them in your mod. Create a s
 
 An example to load a custom model:
 
+``` c#
+
     void Start()
     {
         StartCoroutine(LoadShop());
@@ -27,3 +29,4 @@ An example to load a custom model:
             bundle.Unload(false);
         }
     }
+```
