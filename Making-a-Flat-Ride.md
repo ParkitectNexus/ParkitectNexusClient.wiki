@@ -1,4 +1,4 @@
-This is going to walk you through how to make a *very* basic Flat Ride. It won't cover loading models or [[Asset Bundles]] -- instead, we're going to use a default Unity Cube Primitive, and you can add your own models later on.
+This is going to walk you through how to make a *very* basic Flat Ride. It won't cover loading models or [Asset Bundles](https://parkitectnexus.com/modding-wiki/asset-bundles-for-beginners) -- instead, we're going to use a default Unity Cube Primitive, and you can add your own models later on.
 
 The ride we're going to make is going to be a little 1x1 white box on a larger pad. Guests will walk up to the box, disappear inside of it, and then pop out a little while later.
 
@@ -6,7 +6,7 @@ This tutorial does expect that you have at least a working knowledge of how the 
 
 # Getting Started
 
-First, if you haven't already, follow the steps under [[Getting Started]], including setting up `Main.cs` and `mod.json`. For this example, our mod will be called `MagicSquare`, so you can call it that if you wish. You won't need to add their `ExampleBehaviour` script; we'll be doing it later in this tutorial.
+First, if you haven't already, follow the steps under [Getting Started](https://parkitectnexus.com/modding-wiki/getting-started), including setting up `Main.cs` and `mod.json`. For this example, our mod will be called `MagicSquare`, so you can call it that if you wish. You won't need to add their `ExampleBehaviour` script; we'll be doing it later in this tutorial.
 
 By the end of it, this is what your `Main` class should look like:
 
