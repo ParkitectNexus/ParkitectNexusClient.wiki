@@ -160,6 +160,8 @@ This class will load our `MagicSquare` ride into Parkitect and set some basic se
 	}
 ```
 
+If you want to move to using AssetBundles to add models/animations in the future, this is where you'd load your AssetBundle and return the model.
+
 Now, we're going to create the method we're going to call to create our entire Flat Ride:
 
 ```c#
