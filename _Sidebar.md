@@ -11,6 +11,7 @@ Custom Objects
 --------------
 - [Custom Scenery Template](custom-scenery-template)
 - [Custom Shop Template](Custom-Shop-Template)
+- [Making a Custom Flat Ride](Making-a-Flat-Ride)
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Configuring scenery.json](configuring-scenery.json)
 - [Recolorable Objects](recolorable-objects)
