@@ -125,12 +125,12 @@ However, keep in mind that the underlying ride doesn't know anything about our s
 ```c#
 	public override bool shouldLetGuestsIn(StationController stationController)
 	{
-		return CurrentState == State.Stopped;
+		return cyclingState == CycleState.Stopped;
 	}
 
 	public override bool shouldLetGuestsOut()
 	{
-		return CurrentState == State.Stopped;
+		return cyclingState == CycleState.Stopped;
 	}
 ```
 
