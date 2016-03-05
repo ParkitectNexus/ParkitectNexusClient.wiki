@@ -448,3 +448,19 @@ We've covered a lot of this earlier, but now we actually get to add our Loader t
 ```
 
 We're done! Let's test it!
+
+# Ingame
+
+If all went well, you should see your mod on the Flat Rides building tab:
+
+![It's alive!](http://i.imgur.com/SdRcBXW.jpg)
+
+You can place it:
+
+![The game didn't crash!](http://i.imgur.com/EdsG8mL.jpg)
+
+And people can navigate in/out of it:
+
+![Guests didn't get stuck!](http://i.imgur.com/bWo2b4h.jpg)
+
+Those little colored squares on the asphalt are our debugging information, telling us where the waypoints are, where the edges are, and where the Rabbit Hole squares are. You can get rid of them by going to `LoadFlatRide` in our `MagicSquareLoader` class and changing `SetWaypoints(asset, true);` to `SetWaypoints(asset, false);`
