@@ -72,7 +72,7 @@ However, as it stands now, this isn't doing anything. We're going to need to def
 	public enum CycleState
 	{
 		Running,
-        	Stopped
+		Stopped
 	}
 ```
 
