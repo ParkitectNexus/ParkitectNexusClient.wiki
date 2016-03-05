@@ -12,7 +12,11 @@ Custom Objects
 - [Custom Scenery Template](custom-scenery-template)
 - [Custom Shop Template](Custom-Shop-Template)
 - [Making a Custom Flat Ride](Making-a-Flat-Ride)
+
+Models and Assets
+--------------
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
+- [Using Asset Bundles in Your Mod](asset-bundles)
 - [Configuring scenery.json](configuring-scenery.json)
 - [Recolorable Objects](recolorable-objects)
 - [Sketchup UV Mapping (recoloring)](Recoloring-in-sketchup)
