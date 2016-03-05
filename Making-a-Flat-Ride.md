@@ -473,6 +473,7 @@ If you made it this far, congratulations! You did it! It works! That being said,
 
 If you play around with it for a bit, you'll notice that you can build on top of the path! This is because we haven't set up a Bounding Box yet, but it's an easy fix. Let's return to our `MagicSquareLoader` class:
 
+```c#
 	public void LoadFlatRide()
 	{
 		GameObject asset = LoadRideModel();
@@ -502,6 +503,7 @@ If you play around with it for a bit, you'll notice that you can build on top of
 			bb.setBounds(b);
 			bb.isStatic = true;
 	}
+```
 
 We just added one line at the end of `LoadFlatRide` that loaded a Bounding Box. This Bounding Box is just a little smaller than our ride's base, so now other objects can block our ride from being built.
 
