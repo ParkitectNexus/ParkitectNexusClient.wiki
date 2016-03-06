@@ -523,3 +523,27 @@ We just added one line at the end of `LoadFlatRide` that loaded a Bounding Box. 
 # You Did It!
 
 Yay! You did it! Now, if you'd like, you can use AssetBundles to add models and animations to your ride. You can also play around with some of the settings and experiment to see what you can do -- we've only barely scratched the surface of what's possible.
+
+## Next Steps
+
+Now, try to make the ride prettier! For example, try to go back into the `LoadRideModel` method in our `MagicSquareLoader` script and return a box which is blue and stretched on the y axis. I'll give you a hint on how to change the scale/color: Look at the last section of our `SetWaypoints` function, where we add all those debugging cubes.
+
+If you want to get *really* fancy, you can use the 3D modeling program of your choice to create a custom model for your ride. One thing to keep in mind: our `SetWaypoints` function will put waypoints all over the pad, including ones "inside" your model. What you can do is add `BoxColliders` to your model in Unity, then in `SetWaypoints` do something like this inside that first `for` loop:
+
+```c#
+	Vector3 localPosition = new Vector3(x, 0, y);
+	if (Physics.Raycast(asset.transform.position + localPosition + (Vector3.up * 3.0f), Vector3.down, 3.0f))
+	{
+		continue;
+	}
+	Waypoint wp = new Waypoint();
+	wp.localPosition = localPosition;
+	wp.isRabbitHoleGoal = x < 1.0f && y < 1.0f && x > -1.0f && y > -1.0f;
+	waypoints.Add(new KeyValuePair<float, float>(x, y), wp);
+
+	points.waypoints.Add(wp);
+```
+
+In this example, the `BoxCollider` is centered on a y value of 0 and is 2.5 units tall. You can add multiple child `Colliders` to your AssetBundle if you want to make different shapes -- just keep in mind that the colliders don't actually *work* in Parkitect; it's based off of your *waypoints*. Also keep in mind that unless you set up your own seats, you should mark at least *one* waypoint as `isRabbitHoleGoal` -- otherwise your guests won't have anywhere to go when they get on your ride.
+
+If you wanted to get *really, really* fancy, you could add animations to your model and set them up in Mechanim. When your ride is in the `Running` state, you could adjust a `bool` value on your `Animator` component to make it play an animation. You could even modify our `CurrentState` state machine in conjunction with setting values in your `Animator` to make your ride have multiple different "cycles" -- one where it spins around, one where it moves up and down, etc.
