@@ -4,7 +4,7 @@ The ride we're going to make is going to be a little 1x1 white box on a larger p
 
 ![It's bigger on the inside.](http://i.imgur.com/S8qEUhm.jpg)
 
-This tutorial does expect that you have at least a working knowledge of how the Unity Engine works -- namely, how `GameObjects` and `Components` work.
+This tutorial does expect that you have at least a working knowledge of how the Unity Engine works -- namely, how `GameObjects` and `Components` work. It also expects that you've at least been introduced to programming: You should know how a `for` loop works and what `classes`, `enums`, `fields`, `functions`, and `methods` are.
 
 # Getting Started
 
@@ -528,7 +528,7 @@ Yay! You did it! Now, if you'd like, you can use AssetBundles to add models and 
 
 Now, try to make the ride prettier! For example, try to go back into the `LoadRideModel` method in our `MagicSquareLoader` script and return a box which is blue and stretched on the y axis. I'll give you a hint on how to change the scale/color: Look at the last section of our `SetWaypoints` function, where we add all those debugging cubes.
 
-If you want to get *really* fancy, you can use the 3D modeling program of your choice to create a custom model for your ride. One thing to keep in mind: our `SetWaypoints` function will put waypoints all over the pad, including ones "inside" your model. What you can do is add `BoxColliders` to your model in Unity, then in `SetWaypoints` do something like this inside that first `for` loop:
+If you want to get *really* fancy, you can use the 3D modeling program of your choice to create a custom model for your ride. One thing to keep in mind: our `SetWaypoints` function will put waypoints all over the pad, including ones "inside" your model. What you can do is add `BoxColliders` to your model in Unity, then in `SetWaypoints` do something like this inside that first nested `for` loop:
 
 ```c#
 	Vector3 localPosition = new Vector3(x, 0, y);
