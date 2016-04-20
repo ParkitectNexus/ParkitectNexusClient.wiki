@@ -360,7 +360,7 @@ Now, we're going to add some more boring things:
 
 		flatRide.categoryTag = "Attractions/Flat Ride";
 		_sceneryObjects.Add(flatRide);
-		flatRide.fenceGO = AssetManager.Instance.rideFenceGO;
+		flatRide.fenceStyle = AssetManager.Instance.rideFenceStyles.rideFenceStyles[0].identifier;
 		flatRide.entranceGO = AssetManager.Instance.attractionEntranceGO;
 		flatRide.exitGO = AssetManager.Instance.attractionExitGO;
 		flatRide.entranceExitBuilderGO = AssetManager.Instance.flatRideEntranceExitBuilderGO;
