@@ -35,22 +35,8 @@ For example, the slanted wooden support will be fully recolorable. Thus we will 
 
 If you don't know how to map UV's, please search tutorials for your own modeling program. Thanks to Kenney, there is now an easy way to map UV's in Sketchup, read [this tutorial](Recoloring-in-sketchup).
 
-Next we have to configure the [scenery.json](configuring-scenery.json) file to add in the custom colors. Because we used the red pixel, we need to use "color 1" on the json file. For the model, it ended up like the following
-
-    {
-      "Diagonal Support": {
-        "model": "SM_SlantedSupport",
-        "type": "deco",
-        "price": 5.0,
-        "recolorable": true,
-        "recolorableOptions": {
-          "color1": "#471f00"
-        }
-      }
-    }
-
-The hexadecimal number is the default color for the game when you open the color picker. In my case '#471f00' is brown, **the # in front of it is required**. You can see the hexadecimal code using the in-game color picker. Then edit the json file and hot-reload it using CTRL - R.
-
+Next we have to configure the colors in the mod tool:
+![UVsExample](http://i.imgur.com/BFvXytm.gif)
 Finished
 --------
 Now you have custom colors for your models! Congratulations!
