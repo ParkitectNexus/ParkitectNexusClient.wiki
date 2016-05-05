@@ -433,7 +433,7 @@ We've covered a lot of this earlier, but now we actually get to add our Loader t
 		{
 			_go.GetComponent<MagicSquareLoader>().UnloadScenery();
 
-			Object.Destroy(_go);
+			UnityEngine.Object.Destroy(_go);
 		}
 
 		public string Name
