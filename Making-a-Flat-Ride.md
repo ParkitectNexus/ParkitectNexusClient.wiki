@@ -25,7 +25,7 @@ By the end of it, this is what your `Main` class should look like:
 
 		public void onDisabled()
 		{
-			Object.Destroy(_go);
+			UnityEngine.Object.Destroy(_go);
 		}
 
 		public string Name
