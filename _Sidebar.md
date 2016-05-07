@@ -28,13 +28,13 @@ Releasing
 
 Mod Spark
 ---------
-## Basics
+**Basics**
 - [How Does It Work](how-does-the-tool-work)
 - [Getting Started](getting-started)
 - [Add your first Object](your-first-object)
 - [Exporting](exproting)
 
-## Types
+**Types**
 - [Deco](deco)
 - [Trashbin](trashbin)
 - [Seating](seating)
@@ -44,7 +44,7 @@ Mod Spark
 - [Path Style](path-style)
 - [Coaster Car](coaster-car)
 
-## Extra
+**Extra**
 - [Flat Ride Animator](flat-ride-animator)
 - [FQA](fqa)
 - [Known Issues](known-issues)
