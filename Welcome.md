@@ -1,3 +1,3 @@
-Welcome to the Parkitect modding wiki! Here you'll find all the information you need to start modding Parkitect! If this documentation does not answer you questions, please check out [the modding forums](https://parkitectnexus.com/forum/4-modding-technical).
+Welcome to the Parkitect modding wiki! Here you'll find all the information you need to start modding Parkitect! If this documentation does not answer you questions, please check out [the modding forums](http://parkitectnexus.com/forum/4/modding-technical).
 
 If you've found a typo or additional information for this website, feel free to add or update this wiki! You're able to edit it via [GitHub](https://github.com/ParkitectNexus/ParkitectNexusClient/wiki).
