@@ -6,6 +6,7 @@ Modding
 - [The IMod Interface](the-imod-interface)
 - [Reload mod while developing](hot-reload)
 - [Debugging approaches](Debugging)
+- [GitHub for beginners](GitHub)
 
 Custom Objects
 --------------
