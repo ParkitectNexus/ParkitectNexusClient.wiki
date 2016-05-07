@@ -20,7 +20,7 @@ We need to create a repository first, this repository has **one** mod that can b
 
 ![create repo](http://i.imgur.com/e11zW5h.png)
 
-Fill in the name of your repository (mod) and add an optional description. Make sure you select that the repo is public and "Initialize this repository with a README"
+Fill in the name of your repository (mod) and add an optional description. Make sure you select that the repo is public and "Initialize this repository with a README", click on "Create repository"
 
 ![create repo](http://i.imgur.com/4KqW4ns.png)
 
@@ -60,6 +60,6 @@ Copy the url of your repository, make sure you're not on the release page or som
 
 ![repo url](http://i.imgur.com/OYax8tj.png)
 
-Now copy that in the textfield on ParkitectNexus and follow the steps!
+Now copy that in the textfield on ParkitectNexus and follow the steps! If you want to publish an update of your mod, repeat the steps of uploading and creating a release. Remember, the client will always download the latest created release.
 
 ![pn mod](http://i.imgur.com/elb1jMv.png)
