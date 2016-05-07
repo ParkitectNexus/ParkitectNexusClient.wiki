@@ -25,3 +25,26 @@ Releasing
 - [Preparing For Release](preparing-for-release)
 - [How Does It Work](how-does-the-client-work)
 - [Releasing On ParkitectNexus](releasing-on-parkitectnexus)
+
+Mod Spark
+---------
+## Basics
+- [How Does It Work](how-does-the-tool-work)
+- [Getting Started](getting-started)
+- [Add your first Object](your-first-object)
+- [Exporting](exproting)
+
+## Types
+- [Deco](deco)
+- [Trashbin](trashbin)
+- [Seating](seating)
+- [Lamp](lamp)
+- [Flat Ride](flat-ride)
+- [Shop](shop)
+- [Path Style](path-style)
+- [Coaster Car](coaster-car)
+
+## Extra
+- [Flat Ride Animator](flat-ride-animator)
+- [FQA](fqa)
+- [Known Issues](known-issues)
