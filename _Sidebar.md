@@ -19,7 +19,6 @@ Models and Assets
 - [Beginner Asset Bundles](asset-bundles-for-beginners)
 - [Using Asset Bundles in Your Mod](asset-bundles)
 - [Recolorable Objects](recolorable-objects)
-- [Sketchup UV Mapping (recoloring)](Recoloring-in-sketchup)
 
 Releasing
 ---------
