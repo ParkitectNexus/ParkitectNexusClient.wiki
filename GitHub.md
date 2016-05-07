@@ -6,7 +6,9 @@ This guide is only for people that don't know how to work with git or GitHub yet
 
 Most programmers know how to work with git and GitHub but most other workfields have no idea what it does or how to use it. Git is a so-called version control system (vcs), vcs means that you can revert your project to any point in history and have different versions of the same project on different computers (even on the same computer). A coworker can work on one version while you're working on your own version of the project, in the end you can simply merge 2 versions in 1.
 
-GitHub is a website that hosts git repositories, see a repository as 1 project, as long as that repository is open (open source) for everyone, hosting on GitHub is free. This makes it suitable to host the source of mods.
+GitHub is a website that hosts git repositories, see a repository as 1 project, as long as that repository is open (open source) for everyone, hosting on GitHub is free. This makes it suitable to host the source of mods. 
+
+**This method is only usable for small mod. If you want to create something medium-large, you should really try to [learn real git](https://try.github.io/levels/1/challenges/1)**
 
 # Requirements
 
