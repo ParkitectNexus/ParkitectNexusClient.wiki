@@ -49,6 +49,6 @@ Mod Spark
 
 **Extra**
 
-- [Flat Ride Animator(WIP)](flat-ride-animator)
+- [Flat Ride Animator](flat-ride-animator)
 - [FQA(WIP)](fqa)
 - [Known Issues(WIP)](known-issues)
