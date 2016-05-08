@@ -51,4 +51,4 @@ Mod Spark
 
 - [Flat Ride Animator](flat-ride-animator)
 - [FAQ](fqa)
-- [Known Issues)](known-issues)
+- [Known Issues](known-issues)
