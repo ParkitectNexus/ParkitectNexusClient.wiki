@@ -34,7 +34,7 @@ Mod Spark
 - [How Does It Work](how-does-the-tool-work)
 - [Getting Started](getting-started-spark)
 - [Add your first Object](your-first-object)
-- [~~Exporting~~](exproting)
+- [Exporting(WIP)](exproting)
 
 **Types**
 
@@ -43,12 +43,12 @@ Mod Spark
 - [Seating](seating)
 - [Lamp](lamp)
 - [Flat Ride](flat-ride)
-- [~~Shop~~](shop)
+- [Shop(WIP)](shop)
 - [Path Style](path-style)
-- [~~Coaster Car~~](coaster-car)
+- [Coaster Car(WIP)](coaster-car)
 
 **Extra**
 
-- [~~Flat Ride Animator~~](flat-ride-animator)
-- [~~FQA~~](fqa)
-- [~~Known Issues~~](known-issues)
+- [Flat Ride Animator(WIP)](flat-ride-animator)
+- [FQA(WIP)](fqa)
+- [Known Issues(WIP)](known-issues)
