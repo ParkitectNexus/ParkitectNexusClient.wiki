@@ -52,5 +52,5 @@ The Next-Gen modding tool for Parkitect!
 **Extra**
 
 - [Flat Ride Animator](flat-ride-animator)
-- [FAQ](fqa)
+- [FAQ](faq)
 - [Known Issues](known-issues)
