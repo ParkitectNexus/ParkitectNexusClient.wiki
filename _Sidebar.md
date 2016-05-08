@@ -36,7 +36,7 @@ The Next-Gen modding tool for Parkitect!
 - [How Does It Work](how-does-the-tool-work)
 - [Getting Started](getting-started-spark)
 - [Add your first Object](your-first-object)
-- [Exporting](exproting)
+- [Exporting](exporting)
 
 **Types**
 
