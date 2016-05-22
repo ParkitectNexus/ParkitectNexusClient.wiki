@@ -28,18 +28,18 @@ Releasing
 - [Releasing On ParkitectNexus](releasing-on-parkitectnexus)
 
 [Mod Spark](mod-spark)
----------
+======================
 The Next-Gen modding tool for Parkitect! [Download](https://github.com/ParkitectNexus/Parkitect-Mod-Spark/releases/latest)
 
-**Basics**
-
+Basics
+------
 - [How Does It Work](how-does-the-tool-work)
 - [Getting Started](getting-started-spark)
 - [Add your first Object](your-first-object)
 - [Releasing](releasing-spark)
 
-**Types**
-
+Types
+-----
 - [Deco](deco)
 - [Trashbin](trashbin)
 - [Seating](seating)
@@ -49,7 +49,7 @@ The Next-Gen modding tool for Parkitect! [Download](https://github.com/Parkitect
 - [Path Style](path-style)
 - [Coaster Car](coaster-car)
 
-**Extra**
-
+Extra
+-----
 - [Flat Ride Animator](flat-ride-animator)
 - [FAQ](faq)
