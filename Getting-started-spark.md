@@ -7,9 +7,9 @@ Introduction
 ------------
 Creating your first mod is peanuts. You'll only need a few things.
 
-* The [Mod Spark]()
-* The [Depender]()
-* The [ParkitectNexus Client]()
+* The [Mod Spark](https://github.com/ParkitectNexus/Parkitect-Mod-Spark/releases/latest)
+* The [Depender](https://parkitectnexus.com/assets/dfdbfdbb4e/depender)
+* The [ParkitectNexus Client](https://parkitectnexus.com/download-client)
 * Some Unity knowledge will go a long way
 * Some [Git(Hub) skills](https://github.com/blog/120-new-to-git) [Git Intro](https://github.com/blog/120-new-to-git)
 
