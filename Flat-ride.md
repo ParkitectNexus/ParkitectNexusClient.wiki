@@ -17,7 +17,7 @@ The Rating of your ride.
 
 **Closed Restraints Angle** _(optional)_
 
-This is the angle that all the GameObjects if the name starts with `Restraint` have to rotate to close.
+This is the angle that all the GameObjects with the name that starts with `Restraint` have to rotate to close.
 
 **Size** _(optional)_
 
