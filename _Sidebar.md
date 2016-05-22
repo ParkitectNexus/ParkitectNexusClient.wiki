@@ -26,3 +26,30 @@ Releasing
 - [Preparing For Release](preparing-for-release)
 - [How Does It Work](how-does-the-client-work)
 - [Releasing On ParkitectNexus](releasing-on-parkitectnexus)
+
+[Mod Spark](mod-spark)
+---------
+The Next-Gen modding tool for Parkitect! [Download](https://github.com/ParkitectNexus/Parkitect-Mod-Spark/releases/latest)
+
+**Basics**
+
+- [How Does It Work](how-does-the-tool-work)
+- [Getting Started](getting-started-spark)
+- [Add your first Object](your-first-object)
+- [Releasing](releasing-spark)
+
+**Types**
+
+- [Deco](deco)
+- [Trashbin](trashbin)
+- [Seating](seating)
+- [Lamp](lamp)
+- [Flat Ride](flat-ride)
+- [Shop](shop)
+- [Path Style](path-style)
+- [Coaster Car](coaster-car)
+
+**Extra**
+
+- [Flat Ride Animator](flat-ride-animator)
+- [FAQ](faq)
