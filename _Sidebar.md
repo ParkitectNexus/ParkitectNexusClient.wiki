@@ -27,6 +27,8 @@ Releasing
 - [How Does It Work](how-does-the-client-work)
 - [Releasing On ParkitectNexus](releasing-on-parkitectnexus)
 
+---
+
 [Mod Spark](mod-spark)
 ======================
 The Next-Gen modding tool for Parkitect! [Download](https://github.com/ParkitectNexus/Parkitect-Mod-Spark/releases/latest)
