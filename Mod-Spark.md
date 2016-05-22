@@ -1,4 +1,4 @@
-Welcome to mod spark!
+Welcome to mod spark! Download the lastest version here: https://github.com/ParkitectNexus/Parkitect-Mod-Spark/releases/latest
 
 
 Mod Spark
