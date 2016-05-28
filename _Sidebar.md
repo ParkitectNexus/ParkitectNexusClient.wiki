@@ -5,7 +5,8 @@ Modding
 - [Configuring mod.json](configuring-mod.json)
 - [The IMod Interface](the-imod-interface)
 - [Reload mod while developing](hot-reload)
-- [Debugging approaches](Debugging)
+- [Logging](Logging)
+- [Debugging](Debugging)
 - [GitHub for beginners](GitHub)
 
 Custom Objects
