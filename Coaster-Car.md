@@ -1,7 +1,7 @@
 This is the type you want for Custom Coaster Cars on an existing Coaster (No modded coasters).
 
 #### Important
-The pivot point of the object should be where the front where the frontwheels weel are touching the coaster. Make sure you have a (Empty) GameObject called 'backAxis' and this should be where the back where the backwheels weel are touching the coaster.
+You need to make an (Empty) GameObject called 'backAxis' and this object should line up where the back wheel contacts the rail and center of the train. the origin should be center of the train and also at the point where the wheels contact the rail, but also lead the cart. The origin of the current car and back axis of the next is where the joint will be when the cart is created. 
 
 ![](http://i.imgur.com/zuJW3pp.png). 
 ![](http://i.imgur.com/uycTPqM.png). 
