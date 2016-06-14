@@ -6,15 +6,15 @@
 
 The tool
 ------------
-This tool is a unity plugin that add a couple of [editor windows](http://docs.unity3d.com/ScriptReference/EditorWindow.html).
+ModSpark is a unity plugin that adds a couple of [editor windows](http://docs.unity3d.com/ScriptReference/EditorWindow.html).
 
-If you open the Mod-Setup window there will be a GameObject added to the scene called "ParkitectModManager", on this manager there is a component that saves all the data from the current mod. So you are able to create in each scene one mod. 
+If you open the Mod-Setup window, there will be a GameObject added to the scene called "ParkitectModManager", and on this manager there is a component that saves all the data from the current mod. So you are able to create in each scene one mod. 
 
 
 
 Exporting
 -----
-It's useful to know how exporting works to understand what you are doing and what you are publishing. The steps that does the tool:
+It's useful to know how exporting works to understand what you are doing and what you are publishing. These are the steps the tool takes while exporting your mod:
 
 ----
 **1. Creating Prefabs**
