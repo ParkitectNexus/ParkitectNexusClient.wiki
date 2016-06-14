@@ -15,11 +15,11 @@ Creating your first mod is peanuts. You'll only need a few things.
 
 Setup
 -----
-Make sure that your Parkitect Game has a subfolder named `pnmods`. This folder will contain all your downloaded mods and the ones you are going to be exporting.
+Make sure that your Parkitect Game has a sub-folder named `pnmods`. This folder will contain all your downloaded mods and the ones you are going to be exporting.
 
-First thing you will do is installing [Unity](https://unity3d.com/) (If you had not already). In Unity you will setup all your mods. 
+The first thing you need to do is install [Unity](https://unity3d.com/) (if you didn't already have it). You will set up all your mods in Unity. 
 
-When you installed Untiy you have to create a new project, in this project you will setup all the mods.
+When you installed Unity you have to create a new project, in this project you will setup all the mods.
 
 ![Project Setup](http://i.imgur.com/LFk6uV5.png)
 
