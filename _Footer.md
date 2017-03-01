@@ -1,1 +1,1 @@
-If you have any questions, please visit [the modding forums](https://parkitectnexus.com/forum/4-modding-technical)!
+If you have any questions, please visit [the modding forums](https://parkitectnexus.com/forum/4/modding-technical)!
